@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Digest {{ digest.date }}</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="container">
+        <div class="brand"><a href="/" class="brandlink">Article Analysis</a></div>
+        <div class="sub">Digest for {{ digest.date }} · {{ digest.total_analyzed }} articles</div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="toolbar">
+        <a class="btn" href="/">← Back</a>
+      </div>
+
+      <div class="cards">
+        {% for item in digest.articles %}
+          {% set a = item.analysis %}
+          <div class="acard sentiment-{{ a.sentiment }}">
+            <div class="row">
+              <div class="left">
+                <a class="title" href="{{ item.url }}" target="_blank" rel="noreferrer">
+                  {{ a.headline_rewrite or item.title }}
+                </a>
+                <div class="meta">
+                  <span class="pill">{{ (item.section or "unknown")|upper }}</span>
+                  <span class="muted small">{{ (item.publish_date or item.extractedAt or "")[:10] }}</span>
+                </div>
+              </div>
+              <div class="right">
+                <span class="impact impact-{{ a.market_impact }}">{{ a.market_impact }}</span>
+                <span class="sent">{{ a.sentiment }}</span>
+              </div>
+            </div>
+
+            <div class="summary">{{ a.summary }}</div>
+
+            {% if a.key_facts %}
+              <ul class="facts">
+                {% for f in a.key_facts %}
+                  <li>{{ f }}</li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+
+            <div class="chips">
+              {% for c in a.companies_mentioned[:4] %}
+                <span class="chip blue">
+                  {{ c.name }}{% if c.ticker %} ({{ c.ticker }}){% endif %}
+                </span>
+              {% endfor %}
+              {% for f in a.action_flags %}
+                <span class="chip amber">{{ f.replace("_"," ") }}</span>
+              {% endfor %}
+              {% for t in a.tags[:6] %}
+                <span class="chip">{{ t }}</span>
+              {% endfor %}
+            </div>
+
+            <div class="reason muted small">
+              {{ a.sentiment_reasoning }} · {{ a.market_impact_reasoning }}
+            </div>
+          </div>
+        {% else %}
+          <div class="muted">No articles in this digest.</div>
+        {% endfor %}
+      </div>
+    </div>
+  </body>
+</html>
+

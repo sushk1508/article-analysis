@@ -540,6 +540,46 @@ def run_pipeline(input_file: str, session_cookie: str = "", today_only: bool = F
                  max_articles: int = 60, output_dir: str = "output", delay: float = 0.5):
 
     input_data = json.loads(Path(input_file).read_text(encoding="utf-8"))
+    digest_payload = build_digest_payload(
+        input_data=input_data,
+        session_cookie=session_cookie,
+        today_only=today_only,
+        max_articles=max_articles,
+        delay=delay,
+    )
+    date_str = digest_payload["date"]
+
+    Path(output_dir).mkdir(exist_ok=True)
+    json_out = f"{output_dir}/local_digest_{date_str}.json"
+    html_out = f"{output_dir}/local_digest_{date_str}.html"
+
+    Path(json_out).write_text(
+        json.dumps(digest_payload, indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+
+    generate_html_report(digest_payload["articles"], date_str, html_out)
+
+    log.info(f"\n{'='*50}")
+    log.info(f"✅ Done! {len(digest_payload['articles'])} articles analyzed  (0 API calls, $0 cost)")
+    log.info(f"📄 JSON : {json_out}")
+    log.info(f"🌐 HTML : {html_out}")
+    log.info(f"❌ Failed fetches: {digest_payload.get('failed', 0)}")
+
+
+def build_digest_payload(
+    input_data: dict | list,
+    session_cookie: str = "",
+    today_only: bool = False,
+    max_articles: int = 60,
+    delay: float = 0.5,
+) -> dict:
+    """
+    Core pipeline that returns a digest payload (useful for web apps).
+    Accepts either:
+      - dict with {"date": "...", "articles": [...]}
+      - raw list of article metadata objects
+    """
     articles_meta = input_data.get("articles", input_data) if isinstance(input_data, dict) else input_data
     date_str = input_data.get("date", datetime.now().strftime("%Y-%m-%d")) if isinstance(input_data, dict) else datetime.now().strftime("%Y-%m-%d")
 
@@ -571,40 +611,34 @@ def run_pipeline(input_file: str, session_cookie: str = "", today_only: bool = F
         analysis = analyze_article_local(article_data, section)
 
         if not analysis["is_finance_relevant"] and analysis["relevance_score"] < 2:
-            log.info(f"  ↳ Skipped (not finance relevant)")
+            log.info("  ↳ Skipped (not finance relevant)")
             continue
 
-        digest.append({
-            "url": url,
-            "title": article_data["title"],
-            "section": section,
-            "publish_date": article_data.get("publish_date"),
-            "extractedAt": meta.get("extractedAt", ""),
-            "analysis": analysis,
-        })
-        log.info(f"  ↳ ✓ {analysis['sentiment'].upper()} | {analysis['market_impact']} impact | score={analysis['relevance_score']} | flags={analysis['action_flags']}")
+        digest.append(
+            {
+                "url": url,
+                "title": article_data["title"],
+                "section": section,
+                "publish_date": article_data.get("publish_date"),
+                "extractedAt": meta.get("extractedAt", ""),
+                "analysis": analysis,
+            }
+        )
+        log.info(
+            f"  ↳ ✓ {analysis['sentiment'].upper()} | {analysis['market_impact']} impact | score={analysis['relevance_score']} | flags={analysis['action_flags']}"
+        )
         time.sleep(delay)
 
     digest.sort(key=lambda x: x.get("analysis", {}).get("relevance_score", 0), reverse=True)
 
-    Path(output_dir).mkdir(exist_ok=True)
-    json_out = f"{output_dir}/local_digest_{date_str}.json"
-    html_out = f"{output_dir}/local_digest_{date_str}.html"
-
-    Path(json_out).write_text(json.dumps({
-        "date": date_str, "generated_at": datetime.now().isoformat(),
+    return {
+        "date": date_str,
+        "generated_at": datetime.now().isoformat(),
         "analyzer": "local_nlp_no_api",
-        "total_analyzed": len(digest), "failed": failed,
+        "total_analyzed": len(digest),
+        "failed": failed,
         "articles": digest,
-    }, indent=2, ensure_ascii=False), encoding="utf-8")
-
-    generate_html_report(digest, date_str, html_out)
-
-    log.info(f"\n{'='*50}")
-    log.info(f"✅ Done! {len(digest)} articles analyzed  (0 API calls, $0 cost)")
-    log.info(f"📄 JSON : {json_out}")
-    log.info(f"🌐 HTML : {html_out}")
-    log.info(f"❌ Failed fetches: {failed}")
+    }
 
 
 if __name__ == "__main__":

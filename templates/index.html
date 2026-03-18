@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Article Analysis</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="container">
+        <div class="brand">Article Analysis</div>
+        <div class="sub">Scrape + analyze Livemint and show a clean digest.</div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="card">
+        <div class="row">
+          <div>
+            <div class="h">Run scraper + analyzer</div>
+            <div class="muted">
+              {% if job.running %}
+                Job running (started {{ job.started_at }}).
+              {% elif job.finished_at %}
+                Last run finished {{ job.finished_at }}{% if job.error %} (error){% endif %}.
+              {% else %}
+                No runs yet.
+              {% endif %}
+            </div>
+            {% if job.error %}
+              <div class="error">Error: {{ job.error }}</div>
+            {% endif %}
+          </div>
+          <form method="post" action="/run" class="runform">
+            <label>Max</label>
+            <input type="number" name="max_articles" value="25" min="1" max="80" />
+            <label class="check">
+              <input type="checkbox" name="today_only" />
+              Today only
+            </label>
+            <button type="submit" {% if job.running %}disabled{% endif %}>Run</button>
+          </form>
+        </div>
+        <div class="muted small">
+          Tip: set env var <code>LIVEMINT_COOKIE</code> on Render to access premium pages during analysis.
+        </div>
+      </div>
+
+      {% if latest %}
+        <div class="section">
+          <div class="section-title">Latest digest</div>
+          <a class="digestlink" href="/digest/{{ latest.date }}">
+            <div class="digestmeta">
+              <div class="d">{{ latest.date }}</div>
+              <div class="muted small">
+                {{ latest.total_analyzed }} analyzed · {{ latest.failed }} failed · generated {{ latest.generated_at }}
+              </div>
+            </div>
+            <div class="chev">View →</div>
+          </a>
+        </div>
+      {% endif %}
+
+      <div class="section">
+        <div class="section-title">All digests</div>
+        <div class="grid">
+          {% for d in digests %}
+            <a class="tile" href="/digest/{{ d.date }}">
+              <div class="d">{{ d.date }}</div>
+              <div class="muted small">{{ d.total_analyzed }} analyzed · {{ d.failed }} failed</div>
+            </a>
+          {% else %}
+            <div class="muted">No digests saved yet.</div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
