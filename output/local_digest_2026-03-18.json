@@ -1,0 +1,3084 @@
+{
+  "date": "2026-03-18",
+  "generated_at": "2026-03-18T23:33:42.766832",
+  "analyzer": "local_nlp_no_api",
+  "total_analyzed": 59,
+  "failed": 0,
+  "articles": [
+    {
+      "url": "https://www.livemint.com/companies/news/tata-steel-continues-to-sharpen-india-core-backs-europe-turnaround-with-2-billion-infusion-ninl-debt-green-11773828277364.html",
+      "title": "Tata Steel continues to sharpen India core, backs Europe turnaround with $2 billion infusion",
+      "section": "companies",
+      "publish_date": "2026-03-18T18:24:43+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 10,
+        "headline_rewrite": "Tata Steel continues to sharpen India core, backs Europe turnaround with $2 b...",
+        "summary": "In a series of housekeeping steps, Tata Steel Ltd is streamlining its group structure by merging its numerous domestic subsidiaries into a single entity. The exercise began to simplify the long-term portfolio and as of the latest update in 2024, has completed the amalgamation of five companies into Tata Steel. The five companies are Tata Steel Mining Ltd, Tata Steel Long Products Ltd, S&T Mining Co. Ltd, The Tinplate Co. of India Ltd and Tata Metaliks Ltd. Also Read | After a strong Q3, Tata Steel looks set for a firmer Q4India remains central to this strategy, given its relatively stronger...",
+        "key_facts": [
+          "2 billion (around ₹18,500 crore) into T Steel Holdings Pte.",
+          "At the heart of its India play is the merger of Neelachal Ispat Nigam Ltd (NINL) with the parent, a move aimed at streamlining raw material procurement as the steelmaker’s lease on captive mines expires in fiscal year 2030 (FY30).",
+          "At the same time, the board approved an equity infusion of up to $2 billion (around ₹18,500 crore) into T Steel Holdings Pte."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Tata Steel",
+            "ticker": "TATASTEEL",
+            "exchange": "NSE"
+          },
+          {
+            "name": "India Ltd",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Neelachal Ispat Nigam Ltd",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "T Steel Holdings Pte. Ltd",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "NINL",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "The Tinplate Co.",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Startups & VC",
+          "Infrastructure",
+          "Commodities"
+        ],
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Balanced signals (bull=1, bear=2); polarity=0.04",
+        "market_impact": "high",
+        "market_impact_reasoning": "key triggers: merger, rate; 3 action flags; 3 financial data points",
+        "action_flags": [
+          "acquisition",
+          "debt_concern",
+          "result_due"
+        ],
+        "tags": [
+          "billion",
+          "ninl",
+          "tata",
+          "steel",
+          "Startups & VC",
+          "Infrastructure"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/market/stock-market-news/vedanta-board-to-meet-on-this-date-to-consider-third-interim-dividend-for-fy26-11773849555916.html",
+      "title": "Vedanta board to meet on this date to consider third interim dividend for FY26",
+      "section": "market",
+      "publish_date": "2026-03-18T22:29:14+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 10,
+        "headline_rewrite": "Vedanta board to meet on this date to consider third interim dividend for FY26",
+        "summary": "Mining giant Vedanta said its board of directors is scheduled to meet on Monday, March 23, to consider and approve the third interim dividend on equity shares, if any, for the financial year 2025–26, the company said in its regulatory filing today. According to Trendlyne data, Vedanta has declared an equity dividend amounting to ₹23 per share in the last 12 months and has declared a total of 45 dividends since 2003. The company last announced an ₹16 interim dividend in August 2025, and prior to this, it had announced an ₹7 interim dividend in June. At the current share price of ₹679 apiece,...",
+        "key_facts": [
+          "60.9% jump in profit attributable to its owners, to ₹5,710 crore from ₹3,547 crore in the same period the previous year.",
+          "19% to ₹45,899 crore from ₹38,529 crore in Q3FY25.",
+          "Vedanta Q3 results 2026 For the December-ending quarter (Q3FY26), the company reported a 60.9% jump in profit attributable to its owners, to ₹5,710 crore from ₹3,547 crore in the same period the previous year.",
+          "The total revenue rose 19% to ₹45,899 crore from ₹38,529 crore in Q3FY25."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Vedanta",
+            "ticker": "VEDL",
+            "exchange": "NSE"
+          },
+          {
+            "name": "Divi",
+            "ticker": "DIVISLAB",
+            "exchange": "NSE"
+          },
+          {
+            "name": "Trendlyne",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "RBI",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Macro & Policy",
+          "Banking & Finance",
+          "IT & Technology"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=3, bear=1); polarity=0.03",
+        "market_impact": "high",
+        "market_impact_reasoning": "key triggers: rbi, earnings, results; 2 action flags; 12 financial data points",
+        "action_flags": [
+          "regulatory_action",
+          "dividend"
+        ],
+        "tags": [
+          "company",
+          "consider",
+          "interim",
+          "vedantas",
+          "Macro & Policy",
+          "Banking & Finance"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/market/stock-market-news/micron-technology-shares-extend-rally-ahead-of-second-quarter-earnings-11773838887086.html",
+      "title": "Micron Technology shares extend rally ahead of second quarter earnings",
+      "section": "market",
+      "publish_date": "2026-03-18T21:35:15+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 10,
+        "headline_rewrite": "Micron Technology shares extend rally ahead of second quarter earnings",
+        "summary": "Micron Technology Inc. shares moved higher on Wednesday as the semiconductor firm prepared to release its second quarter earnings results later on Wednesday. Rising memory chip valuations have transformed Micron Technology into a premier stock performer for 2026. Earnings Expectations Investors remain confident that high-priced memory components will significantly improve Micron’s quarterly earnings and future guidance. Also Read | Wall Street edges lower after producer prices data, Fed rate decision in focusMicron Stock Rally At 11:48 a.m. EDT, Micron Technology stock was trading at $469.60,...",
+        "key_facts": [
+          "10.1 billion on $19.",
+          "6 billion in revenue, based on consensus analyst estimates.",
+          "540% and 144%, respectively.",
+          "The Boise, Idaho-based manufacturer is projected to report a fiscal second-quarter net income of $10.1 billion on $19.6 billion in revenue, based on consensus analyst estimates.",
+          "Also Read | Wall Street edges lower after producer prices data, Fed rate decision in focus\n\nMicron Stock Rally At 11:48 a.m. EDT, Micron Technology stock was trading at $469.60, higher by $7.91, or 1.71%."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Nvidia",
+            "ticker": "NVDA",
+            "exchange": "NASDAQ"
+          },
+          {
+            "name": "Micron",
+            "ticker": "MU",
+            "exchange": "NASDAQ"
+          },
+          {
+            "name": "Sandisk Corp.",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Gabelli Funds",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "PSMC",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "HBM",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology",
+          "Macro & Policy",
+          "Startups & VC"
+        ],
+        "sentiment": "bullish",
+        "sentiment_reasoning": "5 bullish signals vs 2 bearish; polarity=0.08",
+        "market_impact": "high",
+        "market_impact_reasoning": "key triggers: fed, earnings, results; 1 action flags; 12 financial data points",
+        "action_flags": [
+          "acquisition"
+        ],
+        "tags": [
+          "billion",
+          "significantly",
+          "micron",
+          "stock",
+          "IT & Technology",
+          "Macro & Policy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/companies/news/mortgage-lender-founded-by-former-hdfc-executive-raises-1-450-crore-buys-majority-in-centrum-housing-11773837579193.html",
+      "title": "Mortgage lender Weaver buys majority stake in Centrum Housing",
+      "section": "companies",
+      "publish_date": "2026-03-18T19:22:36+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 9,
+        "headline_rewrite": "Mortgage lender Weaver buys majority stake in Centrum Housing",
+        "summary": "Housing finance company Weaver Services Pvt Ltd has acquired a majority stake in Centrum Housing Finance Ltd (CHFL). The lender, founded by former HDFC Ltd executive Satrajit Bhattacharya, used the funds to acquire a 75.01% stake in CHFL, the mortgage lending arm of Centrum Capital. Also Read | Weaver Services arm People Home Finance eyes ₹12,000-cr home loan portfolioIn a separate statement, Centrum Capital said the company completed the sale of its entire stake in Centrum Housing on Wednesday. Weaver has also entered into a definitive agreement with Morgan Stanley to acquire its remaining...",
+        "key_facts": [
+          "₹1,450 crore from Premji Invest, Lightspeed Venture Partners, Gaja Capital and over 70 individuals.",
+          "75.01% stake in CHFL, the mortgage lending arm of Centrum Capital.",
+          "24.99% stake in Centrum Housing.",
+          "Weaver on Wednesday said it has completed raising ₹1,450 crore from Premji Invest, Lightspeed Venture Partners, Gaja Capital and over 70 individuals.",
+          "The lender, founded by former HDFC Ltd executive Satrajit Bhattacharya, used the funds to acquire a 75.01% stake in CHFL, the mortgage lending arm of Centrum Capital."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Divi",
+            "ticker": "DIVISLAB",
+            "exchange": "NSE"
+          },
+          {
+            "name": "Morgan Stanley",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Baramati",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Weaver Services Pvt Ltd",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Bhattacharya,",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Maharashtra",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology",
+          "Banking & Finance",
+          "Real Estate"
+        ],
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Balanced signals (bull=3, bear=2); polarity=0.04",
+        "market_impact": "high",
+        "market_impact_reasoning": "key triggers: acquisition, rate; 1 action flags; 6 financial data points",
+        "action_flags": [
+          "acquisition"
+        ],
+        "tags": [
+          "bhattacharya",
+          "housing",
+          "services",
+          "crore",
+          "IT & Technology",
+          "Banking & Finance"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/companies/dcgi-dossier-based-licensing-drug-licensing-norms-india-regulator-drug-manufacturing-guidelines-drug-safety-india-11773830649438.html",
+      "title": "India regulator asks states to implement uniform drug licensing norms to end quality gaps",
+      "section": "companies",
+      "publish_date": "2026-03-18T18:23:03+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 9,
+        "headline_rewrite": "India regulator asks states to implement uniform drug licensing norms to end ...",
+        "summary": "NEW DELHI: India’s top drug regulator has reiterated the need for states to adopt uniform licensing guidelines for all drug-manufacturing applications to maintain the same quality standards across the country. While the law provided a general framework, the absence of a standardized checklist meant that state licensing authorities could have varying requirements, leading to inconsistent evaluations of drug quality and safety. With the unified guidance, the DCGI is trying to close regulatory gaps and ensure that every manufacturer adheres to the same criteria. Under the new protocol,...",
+        "key_facts": [
+          "50 billion pharmaceutical industry, the official added.",
+          "The aim of issuing a comprehensive guidance document mandating a dossier-based licensing system is to eliminate regional regulatory discrepancies and enforce a single, rigorous standard for drug approvals in every state and Union Territory to ensure uniform product licensing across the country, Drugs Controller General of India (DCGI) Dr. Rajeev Singh Raghuvanshi said in a directive in February.",
+          "By enforcing good manufacturing practices, the DCGI is effectively raising the bar for all domestic companies in India’s $50 billion pharmaceutical industry, the official added."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Divi",
+            "ticker": "DIVISLAB",
+            "exchange": "NSE"
+          },
+          {
+            "name": "Macy",
+            "ticker": "M",
+            "exchange": "NYSE"
+          },
+          {
+            "name": "Union Territory",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Drugs Controller General of",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the Online National Drugs Licensing System",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Pharma & Healthcare",
+          "IT & Technology",
+          "IPO & Capital Markets"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=2); polarity=0.13",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: rate; 1 action flags; 1 financial data points",
+        "action_flags": [
+          "regulatory_action"
+        ],
+        "tags": [
+          "gaps",
+          "quality",
+          "data",
+          "regulatory",
+          "Pharma & Healthcare",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-live-updates-jerome-powell-fomc-policy-decision-today-dow-jones-futures-donald-trump-18-march-2026-market-11773833760796.html",
+      "title": "US Fed Meeting 2026 LIVE: US Federal Reserve keeps rates unchanged",
+      "section": "market",
+      "publish_date": "2026-03-18T17:18:47+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 9,
+        "headline_rewrite": "US Fed Meeting 2026 LIVE: US Federal Reserve keeps rates unchanged",
+        "summary": "US Fed Meeting 2026 LIVE: The United States Federal Reserve began its two-day Federal Open Market Committee (FOMC) meeting on 17 March, with its policy decision due today, on 18 March. Market experts anticipate the US Fed is likely to keep the interest rate unchanged in the upcoming FOMC March 2026 meeting, as markets remain sensitive to oil prices amid the US-Iran war. The US Fed's benchmark interest rate currently stands in the range of 3.5% to 3.75%. When is the US Fed meeting announcement? Stay with Livemint for the latest news, developments and updates on the US Federal Reserve's FOMC...",
+        "key_facts": [
+          "0.25% each in an effort to prevent the cooling job market from deteriorating into higher unemployment.",
+          "US Fed Meeting 2026 LIVE: The United States Federal Reserve began its two-day Federal Open Market Committee (FOMC) meeting on 17 March, with its policy decision due today, on 18 March.",
+          "Market experts anticipate the US Fed is likely to keep the interest rate unchanged in the upcoming FOMC March 2026 meeting, as markets remain sensitive to oil prices amid the US-Iran war."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Federal Open Market Committee",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "US Fed",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the US Fed",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the US Federal Reserve’s",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "The United States Federal Reserve",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Fed",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Macro & Policy",
+          "Oil & Gas",
+          "Infrastructure"
+        ],
+        "sentiment": "bearish",
+        "sentiment_reasoning": "4 bearish signals vs 1 bullish; polarity=0.08",
+        "market_impact": "high",
+        "market_impact_reasoning": "key triggers: fed, fomc, policy; 2 action flags; 3 financial data points",
+        "action_flags": [
+          "policy_change",
+          "macro_data"
+        ],
+        "tags": [
+          "fed",
+          "market",
+          "reserve",
+          "meeting",
+          "Macro & Policy",
+          "Oil & Gas"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/companies/macys-posts-strong-q4-results-but-a-reserved-outlook-reflects-uncertainty-around-tariffs-iran-war-11773844861985.html",
+      "title": "Macys posts strong Q4 results but a reserved outlook reflects uncertainty around tariffs, Iran war",
+      "section": "companies",
+      "publish_date": "2026-03-18T20:11:01+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 8,
+        "headline_rewrite": "Macys posts strong Q4 results but a reserved outlook reflects uncertainty aro...",
+        "summary": "NEW YORK (AP) — Macy’s reported stronger-than-expected profits in the crucial fourth-quarter and comparable sales rose again. Macy's CEO Tony Spring said the reserved outlook reflects the \"tension\" between Macy's relatively healthy business and external economic volatility, namely uncertainty from President Donald Trump's tariffs and the war in Iran that has sent energy prices soaring. Comparable sales — sales at established online channels and physical stores— rose 1.8%. But comparable sales for the 125 locations that have been revamped rose 0.9%, an encouraging sign after the sizable...",
+        "key_facts": [
+          "3.9% in morning trading.",
+          "The newest cost increases have hit consumers directly at the pump, and may soon be felt at the retail counter.",
+          "Some additional costs, namely from tariffs, have made for some difficult decisions for retailers, ranging from what they can put on shelves, to how much of their increased costs will passed on to their customers, which are already being more careful with spending."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Macy",
+            "ticker": "M",
+            "exchange": "NYSE"
+          },
+          {
+            "name": "the Supreme Court",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "The Associated Press",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Bloomingdale’s",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Neiman Marcus",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Saks Fifth Avenue",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Macro & Policy",
+          "FMCG & Retail",
+          "Oil & Gas"
+        ],
+        "sentiment": "bullish",
+        "sentiment_reasoning": "5 bullish signals vs 4 bearish; polarity=0.22",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: results, rate; 1 action flags; 1 financial data points",
+        "action_flags": [
+          "result_due"
+        ],
+        "tags": [
+          "reflects",
+          "share",
+          "posts",
+          "results",
+          "Macro & Policy",
+          "FMCG & Retail"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/money/personal-finance/crude-hovers-near-108-amid-us-iran-conflict-how-could-oil-volatility-affect-your-investment-portfolio-11773839933557.html",
+      "title": "Crude hovers near $108 amid US-Iran conflict: How could oil volatility affect your investment portfolio?",
+      "section": "money",
+      "publish_date": "2026-03-18T20:22:13+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 8,
+        "headline_rewrite": "Crude hovers near $108 amid US-Iran conflict: How could oil volatility affect...",
+        "summary": "Due to the ongoing conflict in the Middle East, oil prices are surging again, with Brent crude hovering around $108 a barrel. Disruptions in the Strait of Hormuz, a key oil transit route, are driving up energy prices. Historically, after the initial weeks of underperformance, stocks tend to recover over the next few months as the situation normalises. How to safeguard your finances amid rising crude prices Rising crude can strain your budget and reduce the purchasing power of your savings. Managing personal finances in a $108-a-barrel oil environment can be tricky.",
+        "key_facts": [
+          "Due to the ongoing conflict in the Middle East, oil prices are surging again, with Brent crude hovering around $108 a barrel.",
+          "This conflict is seeing the global transmission of risk via the oil and gas supplies being curtailed due to the closure of the Strait of Hormuz,\" he said\n\nBagga observed that as crude oil crosses $100, the pass-through of this price rise impacts the entire global economy with rapid inflation across transport, logistics, shipping, food and consumption."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Brent",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Oil & Gas",
+          "Macro & Policy",
+          "IPO & Capital Markets"
+        ],
+        "sentiment": "bearish",
+        "sentiment_reasoning": "6 bearish signals vs 1 bullish; polarity=-0.03",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: budget, rate, crude; 1 action flags",
+        "action_flags": [
+          "debt_concern"
+        ],
+        "tags": [
+          "volatility",
+          "risk",
+          "hovers",
+          "prices",
+          "Oil & Gas",
+          "Macro & Policy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/industry/energy/india-gas-crisis-west-asia-war-energy-security-import-dependence-11773407043224.html",
+      "title": "India’s gas crisis: How Iran war poses an outsized threat—explained in charts",
+      "section": "industry",
+      "publish_date": "2026-03-15T07:00:52+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 8,
+        "headline_rewrite": "India’s gas crisis: How Iran war poses an outsized threat—explained in charts",
+        "summary": "The main reason for the drop in domestic production was the collapse of output from KG-D6, an offshore block owned by Reliance Industries and British Petroleum along the coast of Andhra Pradesh. It has been revived after 2021, along with investments by government-owned ONGC in the same area, but production hasn’t reached the 2011-12 peak. When it comes to new players and new capacity, the government introduced the Open Acreage Licensing Policy (OALP) in 2017 to allot blocks to interested companies on a continuous basis. This policy gave companies greater freedom to choose oil and gas blocks,...",
+        "key_facts": [
+          "The main reason for the drop in domestic production was the collapse of output from KG-D6, an offshore block owned by Reliance Industries and British Petroleum along the coast of Andhra Pradesh.",
+          "It has been revived after 2021, along with investments by government-owned ONGC in the same area, but production hasn’t reached the 2011-12 peak."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Reliance",
+            "ticker": "RELIANCE",
+            "exchange": "NSE"
+          },
+          {
+            "name": "Ongc",
+            "ticker": "ONGC",
+            "exchange": "NSE"
+          },
+          {
+            "name": "KG-D6",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "OALP",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Andhra Pradesh",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Oil & Gas",
+          "Macro & Policy",
+          "IT & Technology"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=2); polarity=0.13",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "outsized",
+          "companies",
+          "threatexplained",
+          "iran",
+          "Oil & Gas",
+          "Macro & Policy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/money/personal-finance/claiming-hra-new-rental-rules-kick-in-from-1-april-what-are-the-changes-and-what-happens-if-they-are-ignored-11773820799330.html",
+      "title": "Claiming HRA? New rental rules kick in from 1 April — what are the changes and what happens if they are ignored?",
+      "section": "money",
+      "publish_date": "2026-03-18T15:11:49+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 7,
+        "headline_rewrite": "Claiming HRA? New rental rules kick in from 1 April — what are the changes an...",
+        "summary": "A key change in House Rent Allowance (HRA) rules is set to come into force from 1 April, under which salaried individuals claiming HRA tax benefits should mandatorily report their relationship with the landlord. On 1 April, the Income Tax Act 2025 will also come into effect. The new tax system was introduced in the previous budget to replace the age-old Income Tax Act, 1961, in India. Also Read | New income tax rules from April 1: 7 major changes explained for taxpayersAccording to Sharma, the Income Tax Department verifies such relationships through document checks and system-based data...",
+        "key_facts": [
+          "₹1 lakh per year.",
+          "₹1 lakh, the tax authorities can verify whether the rental income is being correctly reported by the landlord,” he said.",
+          "200% penalty for misreporting? Here's what the rules say If a taxpayer does not properly disclose the landlord-tenant relationship or fails to provide the required details, the rent claim, such as HRA, can be disallowed during assessment, leading to higher taxable income and additional tax liability, Sharma warned, advising taxpayers to ensure compliance.",
+          "A key change in House Rent Allowance (HRA) rules is set to come into force from 1 April, under which salaried individuals claiming HRA tax benefits should mandatorily report their relationship with the landlord.",
+          "By requiring the landlord’s PAN when annual rent exceeds ₹1 lakh, the tax authorities can verify whether the rental income is being correctly reported by the landlord,” he said."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Divi",
+            "ticker": "DIVISLAB",
+            "exchange": "NSE"
+          },
+          {
+            "name": "PAN",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the Income Tax Department",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "HRA",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "House Rent Allowance",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the Annual Information System",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Macro & Policy",
+          "Oil & Gas",
+          "IT & Technology"
+        ],
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Balanced signals (bull=0, bear=1); polarity=-0.01",
+        "market_impact": "high",
+        "market_impact_reasoning": "key triggers: sebi, budget, annual; 1 action flags; 3 financial data points",
+        "action_flags": [
+          "regulatory_action"
+        ],
+        "tags": [
+          "landlord",
+          "pan",
+          "rules",
+          "ignored",
+          "Macro & Policy",
+          "Oil & Gas"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/money/personal-finance/women-are-powering-india-s-next-credit-boom-here-s-what-the-data-shows-11773823231523.html",
+      "title": "Women are powering India’s next credit boom; here’s what the data shows",
+      "section": "money",
+      "publish_date": "2026-03-18T14:17:50+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 7,
+        "headline_rewrite": "Women are powering India’s next credit boom; here’s what the data shows",
+        "summary": "According to this report, women borrowers have emerged as one of the fastest-growing segments in retail credit. The overall portfolio for women borrowers accounts for nearly 27.6 per cent of the total retail credit portfolio by value. Among new-to-credit customers, women now account for about 41 per cent, reflecting a strong expansion in credit access for women as first-time borrowers. Secured business loans to women have seen very strong growth, reflecting the increasing participation of women in entrepreneurship and business activities across the country. India’s next major credit expansion...",
+        "key_facts": [
+          "India is making strong progress in the credit ecosystem, whether it is through digitalisation, better use of data and analytics, adoption of AI and machine learning, or expanding reach.",
+          "It is also making credit accessible to segments of the population that were previously unbanked or underbanked."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "International Women’s Day",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Credit Insights",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Banking & Finance",
+          "IT & Technology",
+          "Power & Energy"
+        ],
+        "sentiment": "bullish",
+        "sentiment_reasoning": "5 bullish signals vs 1 bearish; polarity=0.11",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "growth",
+          "women",
+          "data",
+          "boom",
+          "Banking & Finance",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/technology/decision-on-6g-spectrum-to-be-taken-by-itu-3gpp-post-standard-setting-11773848362743.html",
+      "title": "Decision on 6G spectrum to be taken by ITU & 3GPP post standard setting",
+      "section": "technology",
+      "publish_date": "2026-03-18T21:09:22+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 7,
+        "headline_rewrite": "Decision on 6G spectrum to be taken by ITU & 3GPP post standard setting",
+        "summary": "New Delhi, Mar 18 (PTI) Decision regarding 6G spectrum will be taken by the International Telecommunication Union (ITU) and 3GPP, likely after standards are finalised, Communications Minister Jyotiraditya Scindia said on Wednesday. India has a commitment that Bharat 6G Alliance will work steadfast across its seven working groups to ensure India's participation in setting standards on 6G, he said. India is working with Bharat 6G Alliance to be a partner at the table of setting those standards,\" the Minister told reporters. Asked about the allocation of 6G spectrum, Scindia said: \"That will be...",
+        "key_facts": [
+          "New Delhi, Mar 18 (PTI) Decision regarding 6G spectrum will be taken by the International Telecommunication Union (ITU) and 3GPP, likely after standards are finalised, Communications Minister Jyotiraditya Scindia said on Wednesday.",
+          "The 3rd Generation Partnership Project, or 3GPP, is a global collaboration of seven telecommunications standards organisations (SDOs) that develops technical specifications."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Divi",
+            "ticker": "DIVISLAB",
+            "exchange": "NSE"
+          },
+          {
+            "name": "ITU & 3GPP",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "3GPP",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "The 3rd Generation Partnership Project",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "ITU",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Scindia",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology",
+          "Telecom",
+          "Startups & VC"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=0); polarity=0.07",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "itu",
+          "standards",
+          "technical",
+          "global",
+          "IT & Technology",
+          "Telecom"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/market/ipo/jio-platforms-reliance-ipo-private-issue-drhp-mukesh-ambani-11773730398166.html",
+      "title": "Jio may file draft IPO papers in 2-3 weeks, seek $100-120 billion valuation",
+      "section": "market",
+      "publish_date": "2026-03-17T13:46:17+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 7,
+        "headline_rewrite": "Jio may file draft IPO papers in 2-3 weeks, seek $100-120 billion valuation",
+        "summary": "Mumbai: Jio Platforms, the telecom and digital arm of Reliance Industries, is close to finalizing its draft red herring prospectus (DRHP) and is expected to file the IPO papers with the capital markets regulator in two to three weeks, according to three people familiar with the matter.",
+        "key_facts": [
+          "Mumbai: Jio Platforms, the telecom and digital arm of Reliance Industries, is close to finalizing its draft red herring prospectus (DRHP) and is expected to file the IPO papers with the capital markets regulator in two to three weeks, according to three people familiar with the matter."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Reliance",
+            "ticker": "RELIANCE",
+            "exchange": "NSE"
+          },
+          {
+            "name": "Jio Platforms",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "IPO",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Telecom",
+          "IPO & Capital Markets",
+          "Startups & VC"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=0); polarity=0.07",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "billion",
+          "weeks",
+          "jio",
+          "valuation",
+          "Telecom",
+          "IPO & Capital Markets"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/market/stock-market-news/brent-crude-rebounds-9-6-from-days-low-to-110-on-reports-of-attack-on-iran-s-south-pars-gas-field-11773843333720.html",
+      "title": "Brent crude rebounds 9.6% from day's low to $110 on reports of attack on Iran’s South Pars gas field",
+      "section": "market",
+      "publish_date": "2026-03-18T20:39:45+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 7,
+        "headline_rewrite": "Brent crude rebounds 9.6% from day's low to $110 on reports of attack on Iran...",
+        "summary": "Crude oil prices, which had stabilised earlier in the day, have regained strength, with Brent crude futures rebounding 9.6% from the day’s low to $110 per barrel following reports of an attack on Iran’s South Pars gas field. South Pars is the Iranian segment of the world’s largest natural gas deposit, which Iran shares with Qatar across the Gulf. The attack was widely reported in Israeli media to have been carried out by Israel with the consent of the United States. Qatar, a close US ally that hosts the largest US airbase in the region, described it as an Israeli attack without mentioning any...",
+        "key_facts": [
+          "9.6% from the day’s low to $110 per barrel following reports of an attack on Iran’s South Pars gas field.",
+          "90% of the country’s crude oil exports.",
+          "20% of the world’s oil is transported.",
+          "Crude oil prices, which had stabilised earlier in the day, have regained strength, with Brent crude futures rebounding 9.6% from the day’s low to $110 per barrel following reports of an attack on Iran’s South Pars gas field.",
+          "Gas tanks and parts of a refinery were hit, workers were evacuated to safe locations, and emergency crews were attempting to extinguish the fire, Reuters reported, citing Iran's Fars news agency."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Reuters",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "X.\n\nAlso Read",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Truth Social",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "LPG",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Qatar’s Foreign Ministry",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "NATO",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Oil & Gas",
+          "Macro & Policy",
+          "Infrastructure"
+        ],
+        "sentiment": "bearish",
+        "sentiment_reasoning": "5 bearish signals vs 2 bullish; polarity=-0.12",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: crude; 2 financial data points",
+        "action_flags": [],
+        "tags": [
+          "low",
+          "nearly",
+          "pars",
+          "energy",
+          "Oil & Gas",
+          "Macro & Policy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/news/india/delhi-weather-impacts-flights-indigo-spicejet-air-india-release-advisory-check-status-here-heavy-rainfall-bengaluru-11773849205667.html",
+      "title": "Delhi weather impacts flights! IndiGo, SpiceJet, Air India release advisory — Check status here",
+      "section": "news",
+      "publish_date": "2026-03-18T21:28:02+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 6,
+        "headline_rewrite": "Delhi weather impacts flights! IndiGo, SpiceJet, Air India release advisory —...",
+        "summary": "Heavy rainfall in Delhi impacted flight operations to and from the city late Wednesday. IndiGo, Air India and SpiceJet were among the first to issues and advisory for their customers. Thank you for your patience and understanding.”SpiceJet SpiceJet also shared a weather update in the wake of heavy rainfall and thunderstorm in Delhi NCR on Wednesday. The airlines said, “Due to bad weather in Delhi (DEL), all departures/arrivals and their consequential flights may be affected. Passengers are requested to keep a check on their flight status via http://spicejet.com/#status.”Delhi Weather Update...",
+        "key_facts": [
+          "IndiGo, Air India and SpiceJet were among the first to issues and advisory for their customers.",
+          "Here's what they said:\n\nAir India In its travel advisory issued around 8 pm, Air India said, “Heavy rain and thunderstorm may affect flight operations to/from Delhi this evening.”\n\nThe airlines request flyers to check their flight status here - https://airindia.com/in/en/manage/flight-status.html before heading to the airport."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Indigo",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "SpiceJet",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Air India",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "RMC",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "NCR",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the Regional Meteorological Centre",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Aviation",
+          "IT & Technology",
+          "Startups & VC"
+        ],
+        "sentiment": "bearish",
+        "sentiment_reasoning": "2 bearish signals vs 0 bullish; polarity=-0.12",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "flights",
+          "status",
+          "rainfall",
+          "impacts",
+          "Aviation",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/companies/people/he-dropped-out-of-college-at-33-this-indian-edtech-co-founder-joins-forbes-worlds-billionaires-list-2026-11773839459456.html",
+      "title": "He dropped out of college - at 34, this Indian edtech co-founder joins Forbes World's Billionaires List 2026",
+      "section": "companies",
+      "publish_date": "2026-03-18T19:40:15+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 6,
+        "headline_rewrite": "He dropped out of college - at 34, this Indian edtech co-founder joins Forbes...",
+        "summary": "Where does Pandey rank on Forbes 2026 Billionaires List? At the age of 34, Alakh Pandey debuts on the Forbes Billionaires list at a global rank of 3332. PhysicsWallah IPO PhysicsWallah made a strong listing on the Indian stock markets – listing at a 33% premium over the IPO price of ₹109 per share. In 2016, Alakh Pandey launched his YouTube channel, PhysicsWallah, and ventured into the edtech industry through an online platform. Soon after the YouTube channel, Pandey started to gain popularity among students who were aspiring to secure a seat at IITs across the nation.",
+        "key_facts": [
+          "229 billionaires that India produced this year, are PhysicsWallah cofounders Alakh Pandey and Prateek Boob, who made their debut in the list after their edtech firm went public last year.",
+          "2026 Billionaires List? At the age of 34, Alakh Pandey debuts on the Forbes Billionaires list at a global rank of 3332.",
+          "And among the record 229 billionaires that India produced this year, are PhysicsWallah cofounders Alakh Pandey and Prateek Boob, who made their debut in the list after their edtech firm went public last year.",
+          "PhysicsWallah IPO PhysicsWallah made a strong listing on the Indian stock markets – listing at a 33% premium over the IPO price of ₹109 per share."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Divi",
+            "ticker": "DIVISLAB",
+            "exchange": "NSE"
+          },
+          {
+            "name": "the World’s Billionaires",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Forbes 2026 Billionaires List",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Bachelor",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "YouTube",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Mechanical Engineering",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology",
+          "IPO & Capital Markets",
+          "FMCG & Retail"
+        ],
+        "sentiment": "bullish",
+        "sentiment_reasoning": "4 bullish signals vs 0 bearish; polarity=0.00",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: ipo, rate; 8 financial data points",
+        "action_flags": [],
+        "tags": [
+          "pandey",
+          "physicswallah",
+          "indian",
+          "billionaires",
+          "IT & Technology",
+          "IPO & Capital Markets"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/technology/nvidia-ai-chip-groq3-vera-rubin-chip-ai-strategy-india-11773832650435.html",
+      "title": "Why Nvidia is rewriting its trillion-dollar AI playbook",
+      "section": "technology",
+      "publish_date": "2026-03-18T17:43:32+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 6,
+        "headline_rewrite": "Why Nvidia is rewriting its trillion-dollar AI playbook",
+        "summary": "The current chips consume a lot of energy, and are thus unsustainable in the long run when AI becomes as ubiquitous as smartphones today. It is this that pushed Nvidia to focus on efficiency rather than performance this year, so it is ready for AI’s next wave. Being ready is important, as Nvidia supplies nearly 90% of the world’s AI chips.",
+        "key_facts": [
+          "90% of the world’s AI chips.",
+          "The current chips consume a lot of energy, and are thus unsustainable in the long run when AI becomes as ubiquitous as smartphones today.",
+          "It is this that pushed Nvidia to focus on efficiency rather than performance this year, so it is ready for AI’s next wave."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Nvidia",
+            "ticker": "NVDA",
+            "exchange": "NASDAQ"
+          }
+        ],
+        "sectors": [
+          "IT & Technology",
+          "Oil & Gas"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=0); polarity=0.12",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "nvidia",
+          "trilliondollar",
+          "chips",
+          "rewriting",
+          "IT & Technology",
+          "Oil & Gas"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/technology/tech-news/i-cant-imagine-life-without-tim-cook-shuts-down-retirement-rumors-11773822103121.html",
+      "title": "'I can't imagine life without…': Tim Cook shuts down retirement rumors",
+      "section": "technology",
+      "publish_date": "2026-03-18T15:29:48+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 6,
+        "headline_rewrite": "'I can't imagine life without…': Tim Cook shuts down retirement rumors",
+        "summary": "Apple CEO Tim Cook has ended all rumors surrounding his retirement from the tech giant. In a recent interview, Cook said he loves what he does and he can't imagine life without Apple. During an interview with Good Morning America, Cook called news of him planning to step back a ‘rumor’. Bloomberg reporter Mark Gurman had reported last year that Cook's potential successor Jeff Williams left the iPhone maker in 2025 and left the company without a second-in-command. Since then, Apple's Senior Vice President of Hardware Engineering, John Ternus, has been seen as the potential successor to the...",
+        "key_facts": [
+          "Apple CEO Tim Cook has ended all rumors surrounding his retirement from the tech giant.",
+          "I, uh, 28 years ago, I walked into Apple and I've loved every day of it since."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Apple",
+            "ticker": "AAPL",
+            "exchange": "NASDAQ"
+          },
+          {
+            "name": "Hardware Engineering",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "iPhone",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the Financial Times",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology",
+          "Macro & Policy"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=1); polarity=0.21",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "ternus",
+          "imagine",
+          "step",
+          "retirement",
+          "IT & Technology",
+          "Macro & Policy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/news/world/us-iran-war-day-3-live-updates-israel-hezbollah-lebanon-khamenei-death-trump-gulf-strike-march-2-2026-uae-dubai-pm-modi-11772423158911.html",
+      "title": "US Iran War News LIVE: Pete Hegseth says operation had ‘clear, decisive mission’ to ‘destroy missile threat’ from Tehran",
+      "section": "news",
+      "publish_date": "2026-03-02T09:41:12+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 6,
+        "headline_rewrite": "US Iran War News LIVE: Pete Hegseth says operation had ‘clear, decisive missi...",
+        "summary": "Meanwhile, a new front has opened on Day 3 of the conflict between the US-Israel and Iran. Iran-backed group Hezbollah launched strikes in Israel on Monday in response to the killing of Supreme Leader Ayatollah Ali Khamenei. At least 31 people were killed in Israeli strikes on Lebanon after Hezbollah attack, according to Lebanon's Health Ministry. Track Flight Status LIVE Updates March 2 hereThe fallout of the conflict was also seen in parts of the UAE, as Tehran launched attacks in retaliation for the Israel-US strikes. Stay tuned to this LIVE blog for all the latest updates on the conflict...",
+        "key_facts": [
+          "US-Iran News Today: Saudi Arabia's state oil giant Aramco has shut down its Ras Tanura refinery as a precautionary measure after it was hit by a drone, an industry source told Reuters on Monday, adding that the situation was under control.",
+          "Iran-backed group Hezbollah launched strikes in Israel on Monday in response to the killing of Supreme Leader Ayatollah Ali Khamenei."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Reuters",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Committee",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Health Ministry",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Hezbollah",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the Cabinet Committee on Security",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "UAE",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Oil & Gas",
+          "IT & Technology",
+          "IPO & Capital Markets"
+        ],
+        "sentiment": "bearish",
+        "sentiment_reasoning": "5 bearish signals vs 0 bullish; polarity=0.07",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "operation",
+          "war",
+          "usisrael",
+          "situation",
+          "Oil & Gas",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/news/india/lpg-shortage-incentivize-states-png-adoption-west-asia-war-11773839575948.html",
+      "title": "Amid cooking gas crunch, govt to incentivize states for promoting PNG adoption",
+      "section": "news",
+      "publish_date": "2026-03-18T21:22:48+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 6,
+        "headline_rewrite": "Amid cooking gas crunch, govt to incentivize states for promoting PNG adoption",
+        "summary": "“In the current LPG shortage scenario due to Middle East crisis, OMCs (oil marketing companies) are providing 20% commercial LPG for states. It would be a smart move at this stage for states to enable transition of LPG consumers to PNG. So far, 15 states have started disbursing commercial LPG cylinders under the 20% allocated quota, and 7,200 tonnes has been disbursed, the joint secretary said. Stocks situationIn terms of stocks of petrol, diesel, crude oil and liquefied natural gas (LNG), Sharma said India continues to be comfortably positioned, and that imports of crude and LNG are coming...",
+        "key_facts": [
+          "20% commercial LPG for states.",
+          "30% provided States can help in long-term transition to PNG,” said the letter from Neeraj Mittal, secretary in the petroleum ministry at the Centre.",
+          "20% allocated quota, and 7,200 tonnes has been disbursed, the joint secretary said.",
+          "“In the current LPG shortage scenario due to Middle East crisis, OMCs (oil marketing companies) are providing 20% commercial LPG for states.",
+          "Therefore, it is proposed that even while LPG for commercial is in short supply, its allocation to be increased to 30% provided States can help in long-term transition to PNG,” said the letter from Neeraj Mittal, secretary in the petroleum ministry at the Centre."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Maldives",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "PNG",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "LPG",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the ministry of ports",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Neeraj Mittal",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "LNG",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Oil & Gas",
+          "IT & Technology",
+          "FMCG & Retail"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=1); polarity=-0.07",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: crude; 4 financial data points",
+        "action_flags": [],
+        "tags": [
+          "secretary",
+          "cooking",
+          "png",
+          "tonnes",
+          "Oil & Gas",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/industry/india-carbon-removal-startups-agriculture-11773738929165.html",
+      "title": "Inside the remarkable journey of a tonne of carbon, from Indian fields to corporate ledgers",
+      "section": "industry",
+      "publish_date": "2026-03-17T17:00:30+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 6,
+        "headline_rewrite": "Inside the remarkable journey of a tonne of carbon, from Indian fields to cor...",
+        "summary": "Each verified tonne of CO2 removed from a field like Singha’s becomes a carbon credit, which global corporations currently buy for roughly $150 to $600 per tonne, depending on durability and technology. In a way, carbon credits are financial instruments designed to channel capital from developed economies that are responsible for a larger share of historical emissions into developing countries that are often more exposed to climate impacts. One carbon credit is roughly equivalent to the emissions caused from burning about 430 litres of petrol or a round-trip flight between Delhi and...",
+        "key_facts": [
+          "Each verified tonne of CO2 removed from a field like Singha’s becomes a carbon credit, which global corporations currently buy for roughly $150 to $600 per tonne, depending on durability and technology.",
+          "In a way, carbon credits are financial instruments designed to channel capital from developed economies that are responsible for a larger share of historical emissions into developing countries that are often more exposed to climate impacts."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Singha",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Startups & VC",
+          "IT & Technology",
+          "Oil & Gas"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=1); polarity=0.08",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "credits",
+          "carbon",
+          "way",
+          "indian",
+          "Startups & VC",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/industry/agriculture/india-farmer-producer-organizations-fpo-success-stories-11773655634024.html",
+      "title": "From Buddha rice to zero-pesticide chana: How farmer-run companies are finding their edge",
+      "section": "industry",
+      "publish_date": "2026-03-16T17:00:40+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 6,
+        "headline_rewrite": "From Buddha rice to zero-pesticide chana: How farmer-run companies are findin...",
+        "summary": "Crorepati FPOsBeginning in 2011, India started promoting FPOs to harness the collective bargaining power of farmers, both as buyers of inputs and sellers of crops. Farmers are usually price takers in both input and output markets—which means they cannot determine prices of either the seeds they buy or the harvested grains they sell. They buy inputs in retail and sell their harvest in the wholesale market. In both markets, they accept the price offered by traders. The idea behind the FPO programme was that a large farmer group will be able to aggregate produce, fetch a better price for its...",
+        "key_facts": [
+          "Crorepati FPOs\n\nBeginning in 2011, India started promoting FPOs to harness the collective bargaining power of farmers, both as buyers of inputs and sellers of crops.",
+          "Farmers are usually price takers in both input and output markets—which means they cannot determine prices of either the seeds they buy or the harvested grains they sell."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "FPO",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Crorepati",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "FMCG & Retail",
+          "Power & Energy"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=1); polarity=0.11",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [
+          "fundraise"
+        ],
+        "tags": [
+          "buddha",
+          "buy",
+          "zeropesticide",
+          "price",
+          "FMCG & Retail",
+          "Power & Energy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/economy/india-economic-impact-hormuz-crude-shock-2026-11773308846507.html",
+      "title": "The long shadow of Hormuz: Why the energy shock will haunt India long after the guns fall silent",
+      "section": "economy",
+      "publish_date": "2026-03-12T17:01:01+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 6,
+        "headline_rewrite": "The long shadow of Hormuz: Why the energy shock will haunt India long after t...",
+        "summary": "On 28 February, Trump did what all his predecessors hesitated to do—attack Iran. The West Asian nation, weakened considerably in recent months due to military setbacks and popular uprising among its people unhappy with their economic condition, did not collapse as Trump had expected. It not only fired missiles and drones at Israel and other Arab neighbours, but also did something it has never done before. It effectively closed the Strait of Hormuz, a crucial sea lane that carries about 15% of global oil and 20% of the gas demand. Oil and gas prices have consequently shot up.",
+        "key_facts": [
+          "15% of global oil and 20% of the gas demand.",
+          "14 million barrels of crude and 290 million cubic metres of liquified natural gas (LNG).",
+          "It not only fired missiles and drones at Israel and other Arab neighbours, but also did something it has never done before.",
+          "It effectively closed the Strait of Hormuz, a crucial sea lane that carries about 15% of global oil and 20% of the gas demand."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Trump",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "LNG",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Oil & Gas",
+          "IT & Technology",
+          "IPO & Capital Markets"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=2); polarity=-0.08",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: crude; 4 financial data points",
+        "action_flags": [],
+        "tags": [
+          "energy",
+          "weakened",
+          "million",
+          "west",
+          "Oil & Gas",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/mint-lounge/wellness/high-cortisol-is-the-new-normal-how-to-calm-your-body-down-breathwork-11773740562888.html",
+      "title": "High cortisol is the new normal. Here’s how to calm your body down",
+      "section": "mint-lounge",
+      "publish_date": "2026-03-17T15:48:48+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 6,
+        "headline_rewrite": "High cortisol is the new normal. Here’s how to calm your body down",
+        "summary": "That is when the nervous system gets stuck in survival overdrive, preparing for danger instead of repair and recovery. It is that the nervous system has lost rhythm, and the body no longer knows how to return to baseline. When these foundations improve, the nervous system stops feeling under attack all the time, and the body can move out of survival mode. ● Move every day: Walking, strength work, or gentle movement can reduce stress in the moment and, over time, support a healthier cortisol rhythm. In the long run, the person who sustains energy, clarity, and resilience is the one with a...",
+        "key_facts": [
+          "A 2024 report from Harvard Health Publishing notes that chronic stress keeps cortisol elevated and can interfere with sleep, digestion, reproduction, and growth-related processes.",
+          "In the right rhythm, it is beneficial."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Itc",
+            "ticker": "ITC",
+            "exchange": "NSE"
+          },
+          {
+            "name": "Brain",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Harvard Health Publishing",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Harvard Business Review",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Pharma & Healthcare",
+          "Macro & Policy",
+          "IT & Technology"
+        ],
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Balanced signals (bull=2, bear=3); polarity=0.04",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "rhythm",
+          "survival",
+          "state",
+          "poor",
+          "Pharma & Healthcare",
+          "Macro & Policy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/news/world/criminals-will-pay-for-his-blood-mojtaba-khamenei-on-killing-of-iran-security-chief-ali-larijani-11773852849882.html",
+      "title": "'Criminals will pay for his blood': Mojtaba Khamenei on killing of Iran security chief Ali Larijani",
+      "section": "news",
+      "publish_date": "2026-03-18T22:30:23+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "'Criminals will pay for his blood': Mojtaba Khamenei on killing of Iran secur...",
+        "summary": "Iran's Supreme Leader, Mojtaba Khamenei, on Wednesday (local time) reacted to the killing of Ali Larijani, the country's Supreme National Security Council, saying that \"criminals have to pay soon for his blood,\" Reuters reported. Earlier on Tuesday, the Israeli military said that it had killed Larijani along with Gholamreza Soleimani, the chief of the Islamic Revolutionary Guard Corps (IRGC) Basij unit, a volunteer paramilitary force. Larijani's killing marks an escalation in the war between the US, Israel, and Iran, which is now in its third week. Larijani, who was one of the most powerful...",
+        "key_facts": [
+          "Iran's Supreme Leader, Mojtaba Khamenei, on Wednesday (local time) reacted to the killing of Ali Larijani, the country's Supreme National Security Council, saying that \"criminals have to pay soon for his blood,\" Reuters reported.",
+          "Earlier on Tuesday, the Israeli military said that it had killed Larijani along with Gholamreza Soleimani, the chief of the Islamic Revolutionary Guard Corps (IRGC) Basij unit, a volunteer paramilitary force."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Reuters",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Supreme National Security Council",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the Supreme National Security Council",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Supreme",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Supreme Leader",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "IRGC",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Macro & Policy",
+          "Power & Energy",
+          "IT & Technology"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=1); polarity=0.09",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "national",
+          "blood",
+          "killing",
+          "chief",
+          "Macro & Policy",
+          "Power & Energy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/news/trends/dubai-airport-viral-video-shows-massive-queues-at-arrivals-despite-war-fears-flight-disruptions-11773851121185.html",
+      "title": "Dubai airport viral video shows massive queues at arrivals despite war fears, flight disruptions",
+      "section": "news",
+      "publish_date": "2026-03-18T22:07:10+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "Dubai airport viral video shows massive queues at arrivals despite war fears,...",
+        "summary": "The footage shows passengers standing in long queues with luggage as more travellers continue to arrive at the airport. “Dubai Airport today (18 March)… this is the arrivals immigration line, not exit. However, the viral video appears to suggest that Dubai International Airport continues to see steady passenger movement despite the broader geopolitical uncertainty. Dubai’s Role As A Global Aviation Hub Dubai International Airport is one of the busiest aviation hubs in the world and plays a crucial role in connecting travellers across Asia, Europe, Africa and the Americas. The viral video...",
+        "key_facts": [
+          "A video from Dubai International Airport (DXB) showing large crowds of passengers waiting at immigration counters has gone viral on social media, prompting debate about travel disruptions in the region amid rising geopolitical tensions.",
+          "“Dubai Airport today (18 March)… this is the arrivals immigration line, not exit."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "DXB",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology",
+          "Aviation",
+          "Macro & Policy"
+        ],
+        "sentiment": "bearish",
+        "sentiment_reasoning": "5 bearish signals vs 0 bullish; polarity=0.07",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "international",
+          "fears",
+          "massive",
+          "war",
+          "IT & Technology",
+          "Aviation"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/news/us-news/us-republican-senator-john-cornyn-introduces-bill-to-end-special-treatment-for-lawmakers-at-airports-11773850628421.html",
+      "title": "US Republican Senator John Cornyn introduces Bill to end ‘special treatment’ for lawmakers at airports",
+      "section": "news",
+      "publish_date": "2026-03-18T21:52:14+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "US Republican Senator John Cornyn introduces Bill to end ‘special treatment’ ...",
+        "summary": "John Cornyn has introduced legislation aimed at ending preferential airport security treatment for Members of Congress, requiring them to undergo the same screening procedures as the general public. The proposed End Special Treatment for Congress at Airports Act would mandate that lawmakers follow standard screening rules set by the Transportation Security Administration and prohibit the use of federal funds for expedited or preferential access at airport checkpoints. Cornyn said: “Nobody should be above the rules and regulations imposed on the American people, and a Member pin on your lapel...",
+        "key_facts": [
+          "John Cornyn has introduced legislation aimed at ending preferential airport security treatment for Members of Congress, requiring them to undergo the same screening procedures as the general public.",
+          "The proposed End Special Treatment for Congress at Airports Act would mandate that lawmakers follow standard screening rules set by the Transportation Security Administration and prohibit the use of federal funds for expedited or preferential access at airport checkpoints."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "the Transportation Security Administration",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Congress",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the Department of Homeland Security",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "TSA PreCheck",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "TSA",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Macro & Policy",
+          "IT & Technology",
+          "Aviation"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=3); polarity=0.03",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "bill",
+          "security",
+          "airport",
+          "treatment",
+          "Macro & Policy",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-extends-deadline-to-march-31-what-it-means-for-your-salary-pension-and-allowances-11773827148783.html",
+      "title": "8th Pay Commission extends feedback deadline to 31 March: What it means for your salary, pension and allowances",
+      "section": "money",
+      "publish_date": "2026-03-18T15:58:30+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "8th Pay Commission extends feedback deadline to 31 March: What it means for y...",
+        "summary": "In an important development, the 8th Pay Commission has extended the deadline for submitting responses to its 18-point questionnaire to 31 March 2026. Also Read | 8th Pay Commission salary calculator scam: What it is and how to avoid itWhen was it introduced? The Union Cabinet approved the formation of the 8th Pay Commission in January 2025. Chairman and current status The 8th Pay Commission is chaired by Justice Ranjan Prakash Desai. Also Read | What happens to your DA hike until the 8th Pay Commission is implemented?",
+        "key_facts": [
+          "In an important development, the 8th Pay Commission has extended the deadline for submitting responses to its 18-point questionnaire to 31 March 2026.",
+          "For more details, visit the official website: https://8cpc.gov.in/8th-central-pay-commission/\n\nWhat is the 8th Pay Commission?"
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Cabinet",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "The Union Cabinet",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Macro & Policy",
+          "IT & Technology",
+          "IPO & Capital Markets"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=2); polarity=0.10",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "8th",
+          "salary",
+          "service",
+          "means",
+          "Macro & Policy",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/money/personal-finance/travel-insurance-india-flight-cancellations-iran-us-war-11773824849968.html",
+      "title": "War-hit flight disruptions expose travel insurance gaps",
+      "section": "money",
+      "publish_date": "2026-03-18T15:33:17+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "War-hit flight disruptions expose travel insurance gaps",
+        "summary": "For instance, say your baggage was left behind in the country of origin by the airlines and is due to reach you the next day. But the flight carrying the delayed baggage gets cancelled due to civil unrest. In this case, you will be paid for baggage delay as the first cause of delay was the airline's fault and not the civil unrest.",
+        "key_facts": [
+          "For instance, say your baggage was left behind in the country of origin by the airlines and is due to reach you the next day.",
+          "But the flight carrying the delayed baggage gets cancelled due to civil unrest."
+        ],
+        "companies_mentioned": [],
+        "sectors": [
+          "IT & Technology",
+          "Aviation",
+          "Auto & EV"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=1); polarity=-0.07",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "say",
+          "insurance",
+          "gaps",
+          "flight",
+          "IT & Technology",
+          "Aviation"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/money/should-you-sell-stocks-market-crash-india-11773812850494.html",
+      "title": "Markets fall, fear rises. Should investors really sit this out?",
+      "section": "money",
+      "publish_date": "2026-03-18T13:45:03+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "Markets fall, fear rises. Should investors really sit this out?",
+        "summary": "The Nifty 50 has fallen over 10% from its January peak. The India VIX has spiked. FIIs have been net sellers for months. And now, with the escalation in West Asia, crude surging, and the Strait of Hormuz under threat, investors have one more reason to ask: Should I just wait this out?",
+        "key_facts": [
+          "10% from its January peak.",
+          "The Nifty 50 has fallen over 10% from its January peak.",
+          "The India VIX has spiked."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "The India VIX",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IPO & Capital Markets",
+          "Oil & Gas",
+          "IT & Technology"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=1); polarity=-0.07",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: nifty, fii, crude; 1 financial data points",
+        "action_flags": [],
+        "tags": [
+          "peak",
+          "west",
+          "fall",
+          "surging",
+          "IPO & Capital Markets",
+          "Oil & Gas"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/companies/nvidias-next-act-will-be-its-biggest-and-toughest-11773830389808.html",
+      "title": "Nvidia’s next act will be its biggest—and toughest",
+      "section": "companies",
+      "publish_date": "2026-03-18T16:17:39+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "Nvidia’s next act will be its biggest—and toughest",
+        "summary": "Nvidia’s resources are also a major advantage in a market where vital components like memory are in short supply and seeing significant price surges. The company ended its latest fiscal year in January with $95.2 billion in manufacturing, supply and capacity commitments, which was up nearly $45 billion from just three months prior and far beyond the annual free cash flow of any other chip competitor. Nvidia will likely keep dominating the AI market for the next few years. How investors will choose to value that is far less certain.",
+        "key_facts": [
+          "95.2 billion in manufacturing, supply and capacity commitments, which was up nearly $45 billion from just three months prior and far beyond the annual free cash flow of any other chip competitor.",
+          "Nvidia’s resources are also a major advantage in a market where vital components like memory are in short supply and seeing significant price surges.",
+          "The company ended its latest fiscal year in January with $95.2 billion in manufacturing, supply and capacity commitments, which was up nearly $45 billion from just three months prior and far beyond the annual free cash flow of any other chip competitor."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Nvidia",
+            "ticker": "NVDA",
+            "exchange": "NASDAQ"
+          }
+        ],
+        "sectors": [
+          "Macro & Policy",
+          "IT & Technology"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=0); polarity=0.09",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: annual; 2 financial data points",
+        "action_flags": [],
+        "tags": [
+          "billion",
+          "market",
+          "vital",
+          "biggestand",
+          "Macro & Policy",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/market/stock-market-news/psu-stocks-skid-as-west-asia-tensions-spark-6-trillion-wipeout-11773815325846.html",
+      "title": "PSU stocks lose ₹6 trillion in market cap amid West Asia-led sell-off",
+      "section": "market",
+      "publish_date": "2026-03-18T13:40:07+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "PSU stocks lose ₹6 trillion in market cap amid West Asia-led sell-off",
+        "summary": "The BSE PSU index, which hit its 52-week high of 22,560.74 on 26 February, has declined nearly 7% since then. Even so, the 60-stock index has held up slightly better than the broader market this year, rising about 2% year-to-date while the Nifty 50 is down roughly 9% over the same period.",
+        "key_facts": [
+          "2% year-to-date while the Nifty 50 is down roughly 9% over the same period.",
+          "The BSE PSU index, which hit its 52-week high of 22,560.74 on 26 February, has declined nearly 7% since then.",
+          "Even so, the 60-stock index has held up slightly better than the broader market this year, rising about 2% year-to-date while the Nifty 50 is down roughly 9% over the same period."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "PSU",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "BSE",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IPO & Capital Markets",
+          "Oil & Gas",
+          "IT & Technology"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=1); polarity=0.08",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: nifty; 3 financial data points",
+        "action_flags": [],
+        "tags": [
+          "west",
+          "market",
+          "nearly",
+          "asialed",
+          "IPO & Capital Markets",
+          "Oil & Gas"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/companies/start-ups/upgrad-unacademy-acquisition-deal-break-fee-investor-implications-11773823652011.html",
+      "title": "Mint Explainer: Why a rare exit penalty adds weight to upGrad’s Unacademy bid",
+      "section": "companies",
+      "publish_date": "2026-03-18T16:25:24+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "Mint Explainer: Why a rare exit penalty adds weight to upGrad’s Unacademy bid",
+        "summary": "“We at upGrad have signed a term sheet to acquire Unacademy in an all-stock deal,” said Screwvala in his post on X, and added, “We have also agreed to a break fee were we not close.” Unacademy founder and chief executive Gaurav Munjal, in a separate post, said the transaction would be executed through a 100% share swap and that the valuation would be disclosed only at closing, once the papers are filed.",
+        "key_facts": [
+          "100% share swap and that the valuation would be disclosed only at closing, once the papers are filed.",
+          "“We at upGrad have signed a term sheet to acquire Unacademy in an all-stock deal,” said Screwvala in his post on X, and added, “We have also agreed to a break fee were we not close.” Unacademy founder and chief executive Gaurav Munjal, in a separate post, said the transaction would be executed through a 100% share swap and that the valuation would be disclosed only at closing, once the papers are filed."
+        ],
+        "companies_mentioned": [],
+        "sectors": [
+          "Startups & VC",
+          "IT & Technology"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=2); polarity=0.00",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: rate; 1 action flags; 1 financial data points",
+        "action_flags": [
+          "regulatory_action"
+        ],
+        "tags": [
+          "valuation",
+          "rare",
+          "adds",
+          "transaction",
+          "Startups & VC",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/global/the-iran-war-is-roiling-commodities-far-beyond-oil-11773715019823.html",
+      "title": "The Iran war is roiling commodities far beyond oil",
+      "section": "global",
+      "publish_date": "2026-03-17T09:17:02+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "The Iran war is roiling commodities far beyond oil",
+        "summary": "Many other commodities are stuck, too. The Gulf states, it is rapidly becoming clear, matter for the supply of much more than oil and gas. Their vast hydrocarbon reserves make them ideal locations for firms that process raw materials. And so 22% of the world’s traded urea, 24% of its aluminium, a third of its helium and 45% of its sulphur comes from the region. As drones hit plants and the Hormuz blockade strands exports, such crucial supply chains are experiencing an almighty crunch.",
+        "key_facts": [
+          "22% of the world’s traded urea, 24% of its aluminium, a third of its helium and 45% of its sulphur comes from the region.",
+          "The Gulf states, it is rapidly becoming clear, matter for the supply of much more than oil and gas.",
+          "Their vast hydrocarbon reserves make them ideal locations for firms that process raw materials."
+        ],
+        "companies_mentioned": [],
+        "sectors": [
+          "Oil & Gas",
+          "IT & Technology",
+          "Commodities"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=1); polarity=0.20",
+        "market_impact": "medium",
+        "market_impact_reasoning": "3 financial data points",
+        "action_flags": [],
+        "tags": [
+          "stuck",
+          "strands",
+          "war",
+          "urea",
+          "Oil & Gas",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/companies/byd-plans-double-digit-growth-india-ev-market-11773826480323.html",
+      "title": "BYD eyes double-digit growth in India as it pushes for local certification",
+      "section": "companies",
+      "publish_date": "2026-03-18T16:41:22+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "BYD eyes double-digit growth in India as it pushes for local certification",
+        "summary": "Speaking on the sidelines of the launch of its largest showroom in the country operated by PPS Motors in Delhi on Wednesday, a top BYD executive said that the company is working on homologating BYD Seal and BYD Sealion with Indian agencies, which will remove the import cap of 2,500 units and allow it to sell them based on demand in the market.",
+        "key_facts": [
+          "Speaking on the sidelines of the launch of its largest showroom in the country operated by PPS Motors in Delhi on Wednesday, a top BYD executive said that the company is working on homologating BYD Seal and BYD Sealion with Indian agencies, which will remove the import cap of 2,500 units and allow it to sell them based on demand in the market."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Byd",
+            "ticker": "BYD",
+            "exchange": "HK"
+          },
+          {
+            "name": "PPS Motors",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology",
+          "Auto & EV"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=2); polarity=0.50",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "sealion",
+          "units",
+          "growth",
+          "eyes",
+          "IT & Technology",
+          "Auto & EV"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/opinion/online-views/eichengreen-geo-economic-warriors-weapon-financial-systems-albert-hirschman-trade-flows-critical-supplies-financial-11773747103086.html",
+      "title": "Eichengreen: Geo-economic warriors should realize the perils of turning every edge into a weapon",
+      "section": "opinion",
+      "publish_date": "2026-03-18T14:00:37+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "Eichengreen: Geo-economic warriors should realize the perils of turning every...",
+        "summary": "Russia is pushing its System for Transfer of Financial Messages (SPFS) into the domain of cross-border transactions. A more serious competitor for the dollar and US correspondent banking system is China’s Cross-Border Interbank Payment System (CIPS), now with some 1,700 banks participating directly and indirectly. Analysts warn that willy-nilly use of sanctions will lend more impetus to such initiatives and thus end up undermining the global role of the American dollar, eliminating America’s ability to leverage finance to its advantage.",
+        "key_facts": [
+          "Russia is pushing its System for Transfer of Financial Messages (SPFS) into the domain of cross-border transactions.",
+          "A more serious competitor for the dollar and US correspondent banking system is China’s Cross-Border Interbank Payment System (CIPS), now with some 1,700 banks participating directly and indirectly."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "China’s Cross-Border Interbank Payment System",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Banking & Finance",
+          "Oil & Gas"
+        ],
+        "sentiment": "bearish",
+        "sentiment_reasoning": "3 bearish signals vs 0 bullish; polarity=0.10",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "transactions",
+          "dollar",
+          "serious",
+          "willynilly",
+          "Banking & Finance",
+          "Oil & Gas"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/economy/west-asia-conflict-fertilizer-supply-india-11773813834672.html",
+      "title": "Fuel, fertilizer, and food: The long tail of Iran conflict for India",
+      "section": "economy",
+      "publish_date": "2026-03-18T13:14:03+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "Fuel, fertilizer, and food: The long tail of Iran conflict for India",
+        "summary": "As gas availability shrinks, fertilizer output is likely to come under pressure even as supplies from the region face disruption. While government policy shields farmers from price volatility, higher global prices feed directly into the subsidy bill. The experience of the Russia-Ukraine war showed how such shocks can also spill into food inflation.",
+        "key_facts": [
+          "As gas availability shrinks, fertilizer output is likely to come under pressure even as supplies from the region face disruption.",
+          "While government policy shields farmers from price volatility, higher global prices feed directly into the subsidy bill."
+        ],
+        "companies_mentioned": [],
+        "sectors": [
+          "Macro & Policy",
+          "Oil & Gas"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=3); polarity=0.07",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "spill",
+          "volatility",
+          "war",
+          "subsidy",
+          "Macro & Policy",
+          "Oil & Gas"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/market/stock-market-news/equity-markets-sensex-earnings-growth-west-asia-tensions-oil-prices-sensex-nifty-valuation-11773710893784.html",
+      "title": "Sensex logs one of its worst starts in decades. A valuation reset next?",
+      "section": "market",
+      "publish_date": "2026-03-17T11:35:08+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "Sensex logs one of its worst starts in decades. A valuation reset next?",
+        "summary": "Historic slumpThe market's weak start, however, places 2026 alongside periods of acute global stress. The only worse openings came during the pandemic-driven crash in 2020, when the index plunged nearly 30%, and the global financial crisis in 2008, when it dropped 23%. The other two instances were 1995 and 1982, when the index fell 17% and 14%, respectively.",
+        "key_facts": [
+          "30%, and the global financial crisis in 2008, when it dropped 23%.",
+          "17% and 14%, respectively.",
+          "Historic slump\n\nThe market's weak start, however, places 2026 alongside periods of acute global stress.",
+          "The only worse openings came during the pandemic-driven crash in 2020, when the index plunged nearly 30%, and the global financial crisis in 2008, when it dropped 23%."
+        ],
+        "companies_mentioned": [],
+        "sectors": [
+          "IPO & Capital Markets",
+          "Startups & VC",
+          "IT & Technology"
+        ],
+        "sentiment": "bearish",
+        "sentiment_reasoning": "3 bearish signals vs 0 bullish; polarity=-0.02",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: sensex; 4 financial data points",
+        "action_flags": [],
+        "tags": [
+          "start",
+          "decades",
+          "valuation",
+          "logs",
+          "IPO & Capital Markets",
+          "Startups & VC"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/opinion/online-views/pride-ai-powerful-force-doom-collective-wisdom-tech-bros-technology-artificial-intelligence-11773746538245.html",
+      "title": "Pride in AI is a powerful force: It could result in doom without the oversight of collective wisdom",
+      "section": "opinion",
+      "publish_date": "2026-03-18T12:25:36+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "Pride in AI is a powerful force: It could result in doom without the oversigh...",
+        "summary": "In this, the world of business has it harder than the social sector in one specific respect. A business is ultimately about making money. The immediate goal of the salesperson—close the deal, hit the number—is structurally at some distance from the deeper effect that generates pride. The social sector, at least in principle, has no such problem. The work itself—the learning of children, the curing of patients, the well-being of communities—generates pride.",
+        "key_facts": [
+          "In this, the world of business has it harder than the social sector in one specific respect.",
+          "The immediate goal of the salesperson—close the deal, hit the number—is structurally at some distance from the deeper effect that generates pride."
+        ],
+        "companies_mentioned": [],
+        "sectors": [
+          "IT & Technology",
+          "Power & Energy"
+        ],
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Balanced signals (bull=0, bear=0); polarity=-0.05",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "wisdom",
+          "doom",
+          "collective",
+          "work",
+          "IT & Technology",
+          "Power & Energy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/economy/china-fdi-press-note-3-india-china-trade-investment-ev-supply-chain-industrial-policy-11773682063150.html",
+      "title": "FDI from China: From Thailand to Brazil, global lessons for India’s cautious playbook",
+      "section": "economy",
+      "publish_date": "2026-03-17T09:00:34+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "FDI from China: From Thailand to Brazil, global lessons for India’s cautious ...",
+        "summary": "There were strict localization rules: the ratio of locally produced to imported EVs was staggered to increase from 1 in 2024 to 3 by 2027. But Chinese EV producers are highly vertically integrated and don’t need local suppliers. Further, the traditional auto part suppliers in Thailand tend to be small units without expertise in battery production or software processes, both critical to EVs. Thus, they were left out of the EV boom: in 2023, over 10 auto parts firms closed, and production was down by 30%.",
+        "key_facts": [
+          "There were strict localization rules: the ratio of locally produced to imported EVs was staggered to increase from 1 in 2024 to 3 by 2027.",
+          "But Chinese EV producers are highly vertically integrated and don’t need local suppliers."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "FDI",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Auto & EV",
+          "IT & Technology"
+        ],
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Balanced signals (bull=0, bear=1); polarity=-0.03",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "thailand",
+          "fdi",
+          "china",
+          "units",
+          "Auto & EV",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/mint-lounge/business-of-life/ai-free-label-iran-war-claude-chatgpt-11773742024632.html",
+      "title": "AI news tracker: A backlash against AI grows as people start movements promoting human-only products",
+      "section": "mint-lounge",
+      "publish_date": "2026-03-18T09:00:33+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "AI news tracker: A backlash against AI grows as people start movements promot...",
+        "summary": "An AI Free Label “I am Conan O’Brien, and I am honoured to be the last human host of the Academy Awards.” That line drew one of the biggest cheers of the night at the Oscars. You might come across labels like “Proudly Human”, “No AI”, or “AI Free” appearing in films, or books or websites. This is all a part of a conscious effort to keep pockets of the human experience free of AI. Also Read | AI tracker: Data theft and robotaxis in focusAI and War The US and Israel’s ongoing war on Iran is raising new questions about the efficacy and ethicality of using AI systems in warfare. Informed...",
+        "key_facts": [
+          "An AI Free Label “I am Conan O’Brien, and I am honoured to be the last human host of the Academy Awards.” That line drew one of the biggest cheers of the night at the Oscars.",
+          "In fact, efforts are on to develop a single standard or label that can be used to market products or services that have no AI in them."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Oscars",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the Academy Awards",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology",
+          "Auto & EV"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=1); polarity=0.12",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "start",
+          "war",
+          "label",
+          "tracker",
+          "IT & Technology",
+          "Auto & EV"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/mint-lounge/ideas/abandoned-pets-dubai-crisis-iran-us-israel-war-dogs-cats-emergency-11773731769999.html",
+      "title": "Don't leave pets behind: Essential tips for emergency preparedness",
+      "section": "mint-lounge",
+      "publish_date": "2026-03-18T08:00:32+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "Don't leave pets behind: Essential tips for emergency preparedness",
+        "summary": "Shelters fill, stray populations rise, and rescue organisations scramble to house animals whose families left without them. When pets are not part of emergency planning, they quickly become the hardest logistical problem to solve. Most airlines and evacuation transport systems require animals to travel in secure crates. Preparing pets for occasional boarding, crate time, and interaction with other caregivers helps them cope better if separated from owners. Emergency planning for pets does not require elaborate preparation.",
+        "key_facts": [
+          "Images circulating this week show dogs tied to poles and kittens left in cardboard boxes as families flee conflict zones.",
+          "It happens because they never planned for such a situation."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Next",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Punch",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology",
+          "IPO & Capital Markets",
+          "Aviation"
+        ],
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Balanced signals (bull=2, bear=2); polarity=0.04",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "animals",
+          "pets",
+          "emergency",
+          "pet",
+          "IT & Technology",
+          "IPO & Capital Markets"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/videos/166-trillion-made-in-india-drone-market-india-targets-china-under-new-manufacturing-push-11773781233307.html",
+      "title": "₹1.66 Trillion Made-In-India Drone Market: India Targets China Under New Manufacturing Push",
+      "section": "videos",
+      "publish_date": "2026-03-18T02:32:01+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "₹1.66 Trillion Made-In-India Drone Market: India Targets China Under New Manu...",
+        "summary": "₹1.66 Trillion Made-In-India Drone Market: India Targets China Under New Manufacturing PushIndia is preparing a larger domestic drone manufacturing push as the civil aviation ministry works on Mission Drone Shakti, a new incentive framework aimed at expanding local production and reducing dependence on China. The proposed plan is expected to support research, component manufacturing and sales-linked incentives as India positions itself for rapid growth in the drone sector. Industry bodies such as Drone Federation of India say the move is critical as domestic demand rises across strategic and...",
+        "key_facts": [
+          "₹1.66 Trillion Made-In-India Drone Market: India Targets China Under New Manufacturing Push\n\nIndia is preparing a larger domestic drone manufacturing push as the civil aviation ministry works on Mission Drone Shakti, a new incentive framework aimed at expanding local production and reducing dependence on China.",
+          "The proposed plan is expected to support research, component manufacturing and sales-linked incentives as India positions itself for rapid growth in the drone sector."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Drone Federation of India",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Oil & Gas",
+          "Macro & Policy",
+          "Aviation"
+        ],
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Balanced signals (bull=2, bear=1); polarity=0.02",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "market",
+          "china",
+          "watch",
+          "push",
+          "Oil & Gas",
+          "Macro & Policy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/news/world/iran-intel-minister-esmail-khatib-killed-in-strikes-confirms-israel-president-who-was-he-11773851657863.html",
+      "title": "Iran Intel Minister Esmail Khatib killed in Israeli strikes, confirms President Pezeshkian — who was he?",
+      "section": "news",
+      "publish_date": "2026-03-18T22:10:59+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 4,
+        "headline_rewrite": "Iran Intel Minister Esmail Khatib killed in Israeli strikes, confirms Preside...",
+        "summary": "Iran confirmed the killing of its intelligence minister Esmail Khatib on Wednesday. Why did Israel kill Esmail Khatib? Israel killed Iran's intelligence minister Esmail Khatib just a day after killing its powerful security chief Ali Larijani. Who was Esmail Khatib? Esmaeil Khatib has served as Iran’s Intelligence Minister since August 2021, The Sunday Guardian reported.",
+        "key_facts": [
+          "Israel killed Iran's intelligence minister Esmail Khatib just a day after killing its powerful security chief Ali Larijani.",
+          "It declared on Wednesday that its military is authorised to kill any senior Islamic Republic figure it gets in its sights."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Israelis & Americans",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Defence",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "The Sunday Guardian",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "supreme",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Intel",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "The Iranian Ministry of Intelligence",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Power & Energy",
+          "Oil & Gas",
+          "Macro & Policy"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=2); polarity=0.13",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "pezeshkian",
+          "intelligence",
+          "killing",
+          "minister",
+          "Power & Energy",
+          "Oil & Gas"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/news/world/middleeast-conflict-russia-and-iran-are-brothers-in-hatred-long-war-benefits-putin-says-zelenskyy-11773844318436.html",
+      "title": "Middle East conflict: Russia and Iran 'are brothers in hatred'; long war benefits Putin, says Zelenskyy",
+      "section": "news",
+      "publish_date": "2026-03-18T21:43:34+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 4,
+        "headline_rewrite": "Middle East conflict: Russia and Iran 'are brothers in hatred'; long war bene...",
+        "summary": "While many continue to speculate who would emerge as the winner, according to Ukrainian President Volodymyr Zelenskyy, as of now, the winner seems to be his Russian counterpart, Vladimir Putin. Zelenskyy said Putin wanted a \"long war\" between the US, Israel and Iran, a conflict that would weaken Kyiv, since the US resources are being deployed elsewhere. Zelenskyy on US-Iran conflict The Ukrainian President commented on the ongoing US-Iran war, adding that he had a \"very bad feeling\" regarding the impact of the conflict on the ongoing war in Kyiv. Also Read | The Middle East needs to learn how...",
+        "key_facts": [
+          "In an interview with the BBC, Zelenskyy said that with the US' war in Iran, Kyiv is likely to face a shortage of missiles it is using to fight Russia.",
+          "According to Zelenskyy, the situation in the Middle East is benefiting the Russian President, because Iran's Islamic Revolutionary Guard Corps (IRGC) shut the Strait of Hormuz, pushing the energy prices higher."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Islamic Revolutionary Guard Corps",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "BBC",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "IRGC",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Zelenskyy",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Supreme",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology",
+          "Auto & EV"
+        ],
+        "sentiment": "bearish",
+        "sentiment_reasoning": "5 bearish signals vs 1 bullish; polarity=0.03",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "middle",
+          "war",
+          "putin",
+          "ukrainian",
+          "IT & Technology",
+          "Auto & EV"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/market/mark-to-market/eternal-share-price-zomato-blinkit-quick-commerce-india-food-delivery-11773820938863.html",
+      "title": "Eternal: Zomato turf intact, but Blinkit may face a new threat",
+      "section": "market",
+      "publish_date": "2026-03-18T14:31:23+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 4,
+        "headline_rewrite": "Eternal: Zomato turf intact, but Blinkit may face a new threat",
+        "summary": "The other reason could be agentic AI—an artificial intelligence system that can perform tasks that human agents can do. For instance, a customer may not have the time to check and compare prices, delivery timelines of a particular product available on various platforms such as Blinkit, Instamart, Zepto. Agentic AI might be able to compare prices and delivery timelines of the product on multiple platforms, and even place the order on behalf of the user.",
+        "key_facts": [
+          "The other reason could be agentic AI—an artificial intelligence system that can perform tasks that human agents can do.",
+          "For instance, a customer may not have the time to check and compare prices, delivery timelines of a particular product available on various platforms such as Blinkit, Instamart, Zepto."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Zomato",
+            "ticker": "ZOMATO",
+            "exchange": "NSE"
+          },
+          {
+            "name": "Eternal",
+            "ticker": "ETERNAL",
+            "exchange": "NSE"
+          },
+          {
+            "name": "Blinkit",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology"
+        ],
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Balanced signals (bull=0, bear=0); polarity=0.04",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "zepto",
+          "intact",
+          "prices",
+          "timelines",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/global/ordinary-defiance-dubai-missile-alerts-11773563947175.html",
+      "title": "Flowers under the jets: Finding home in the middle of Dubai’s ‘dual rhythm’",
+      "section": "global",
+      "publish_date": "2026-03-15T17:07:16+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 4,
+        "headline_rewrite": "Flowers under the jets: Finding home in the middle of Dubai’s ‘dual rhythm’",
+        "summary": "I ran out of the house barefoot and down the path towards the pool, shouting for them to come inside. The sky had turned strangely mesmerizing. Streaks of light shot upwards and bloomed into bursts that dissolved into puffs of smoke. At that moment I didn’t know what they were—drone, missile, something else entirely. I only knew I had never seen anything like it: flashes briefly illuminating the indigo sky before dissolving into soft clouds that hung above the city.",
+        "key_facts": [
+          "Then something older than thought kicked in.",
+          "My body reacted before my mind could fully catch up."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Halfway",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology",
+          "Aviation"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=3); polarity=0.10",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "rhythm",
+          "middle",
+          "dual",
+          "soft",
+          "IT & Technology",
+          "Aviation"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/mint-lounge/art-and-culture/oscars-awards-sinners-ryan-coogler-michael-b-jordan-paul-thomas-anderson-one-battle-after-another-jessie-buckley-film-11773656960242.html",
+      "title": "Oscars 2026: Winners and Sinners",
+      "section": "mint-lounge",
+      "publish_date": "2026-03-16T16:31:42+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 4,
+        "headline_rewrite": "Oscars 2026: Winners and Sinners",
+        "summary": "Sinners won for Cinematography — marking the first time that a female cinematographer, the fantastic Autumn Durald Arkapaw, won the prize — while One Battle won for Editing. In the front row sat Best Actor nominee Timothée Chalamet, who has recently received great backlash for being disparaging toward ballet and opera. He eventually — and poetically — lost to Sinners actor Michael B. Jordan. Jessie Buckley won Best Actress for Hamnet, and to all newly minted Buckley fans, I would strongly recommend Charlie Kaufman’s I’m Thinking Of Ending Things. Best Casting is an addition to the Oscars that...",
+        "key_facts": [
+          "While Sean Penn also did not show up to collect his third Oscar (Best Supporting Actor, One Battle After Another) — possibly because he prefers events where he can chainsmoke, like the Golden Globe awards — Redford had a better reason.",
+          "Conan O’Brien was a first-class host, finding the precarious balance between doing a job well and not taking it at too seriously."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "the “HasASmallPenis Theatre",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Coogler’s Sinners",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Best Supporting Actor",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "The Sundance Film Institute",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the Dolby Theatre",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the Academy Awards",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology",
+          "Commodities",
+          "Auto & EV"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=1); polarity=0.22",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "redford",
+          "winners",
+          "actor",
+          "oscar",
+          "IT & Technology",
+          "Commodities"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/companies/news/nazara-tech-bluetile-bestplay-acquisition-gaming-industry-india-11773838597708.html",
+      "title": "Nazara Technologies to buy two Spanish gaming firms",
+      "section": "companies",
+      "publish_date": "2026-03-18T19:33:14+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 3,
+        "headline_rewrite": "Nazara Technologies to buy two Spanish gaming firms",
+        "summary": "\"We are sitting on around $100 million cash right now, most of which will be meaningfully used up for acquiring the first 50% in Bluetile and BestPlay,\" he explained. \"We are a cash-generating company, so this shouldn't be a problem.\"",
+        "key_facts": [
+          "100 million cash right now, most of which will be meaningfully used up for acquiring the first 50% in Bluetile and BestPlay,\" he explained.",
+          "\"We are sitting on around $100 million cash right now, most of which will be meaningfully used up for acquiring the first 50% in Bluetile and BestPlay,\" he explained.",
+          "\"We are a cash-generating company, so this shouldn't be a problem.\""
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Nazara",
+            "ticker": "NAZARA",
+            "exchange": "NSE"
+          }
+        ],
+        "sectors": [
+          "IT & Technology"
+        ],
+        "sentiment": "bullish",
+        "sentiment_reasoning": "1 bullish signals vs 0 bearish; polarity=0.38",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "company",
+          "nazara",
+          "buy",
+          "explained",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/global/powells-second-to-last-meeting-previews-an-increasingly-divided-fed-11773796074975.html",
+      "title": "Powell’s second-to-last meeting previews an increasingly divided Fed",
+      "section": "global",
+      "publish_date": "2026-03-18T06:39:48+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 3,
+        "headline_rewrite": "Powell’s second-to-last meeting previews an increasingly divided Fed",
+        "summary": "Divisions at the Fed have been building. What until recently had been a culture of near-unanimous votes has given way to more dissent, particularly from the governors President Trump has placed on the board. Over the past year, his three appointees have broken from the majority, including two at the Fed’s last meeting. This week, all three are candidates to dissent in favor of a cut.",
+        "key_facts": [
+          "Divisions at the Fed have been building.",
+          "What until recently had been a culture of near-unanimous votes has given way to more dissent, particularly from the governors President Trump has placed on the board."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Divi",
+            "ticker": "DIVISLAB",
+            "exchange": "NSE"
+          },
+          {
+            "name": "Fed",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Macro & Policy"
+        ],
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Balanced signals (bull=0, bear=1); polarity=0.00",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "fed",
+          "divided",
+          "past",
+          "meeting",
+          "Macro & Policy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/industry/india-airlines-west-asia-war-aviation-crisis-indigo-air-india-spicejet-11773582889217.html",
+      "title": "How the West Asia conflict adds to Indian airlines' turbulence",
+      "section": "industry",
+      "publish_date": "2026-03-16T09:00:33+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 3,
+        "headline_rewrite": "How the West Asia conflict adds to Indian airlines' turbulence",
+        "summary": "The financial damage of such disruptions would mount quickly for Indian airlines. Kinjal Shah, senior vice president, corporate ratings at Icra Ltd, said operations to West Asia make up 15-20% of the Indian aviation industry’s revenues. “These disruptions have resulted in not just revenue loss, but also higher costs, from additional airport charges as more aircraft remain on ground, to higher fuel costs due to longer routings,” said Shah.",
+        "key_facts": [
+          "20% of the Indian aviation industry’s revenues.",
+          "The financial damage of such disruptions would mount quickly for Indian airlines.",
+          "Kinjal Shah, senior vice president, corporate ratings at Icra Ltd, said operations to West Asia make up 15-20% of the Indian aviation industry’s revenues."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Icra Ltd",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Aviation"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=2); polarity=0.15",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "west",
+          "turbulence",
+          "adds",
+          "indian",
+          "Aviation"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/technology/tech-news/elon-musks-x-limits-dislike-button-to-verified-users-to-curb-spam-bots-11773849345782.html",
+      "title": "Elon Musk's X limits ‘dislike button’ to verified users to curb spam bots",
+      "section": "technology",
+      "publish_date": "2026-03-18T21:32:17+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": false,
+        "relevance_score": 2,
+        "headline_rewrite": "Elon Musk's X limits ‘dislike button’ to verified users to curb spam bots",
+        "summary": "Elon Musk has announced that the dislike button on X will be restricted to subscribers and verified accounts in an effort to curb spam and bot activity. In a post on the platform, Musk said: “To prevent spam bot attacks, the dislike button will be for subscribers/verified accounts only.”Musk revives focus on bot crackdown on X For Elon Musk, the problem of bots has long been a central issue on X. Even before acquiring the platform in 2022, Musk had flagged fake and automated accounts as a major concern, at one point suggesting they could derail the deal. Despite these concerns, the platform...",
+        "key_facts": [
+          "Elon Musk has announced that the dislike button on X will be restricted to subscribers and verified accounts in an effort to curb spam and bot activity.",
+          "In a post on the platform, Musk said: “To prevent spam bot attacks, the dislike button will be for subscribers/verified accounts only.”\n\nMusk revives focus on bot crackdown on X For Elon Musk, the problem of bots has long been a central issue on X."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "X. Even",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Auto & EV"
+        ],
+        "sentiment": "bearish",
+        "sentiment_reasoning": "2 bearish signals vs 1 bullish; polarity=-0.15",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "fake",
+          "button",
+          "musk",
+          "musks",
+          "Auto & EV"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/technology/tech-news/is-x-down-thousands-of-users-report-issues-with-app-and-website-11773846700274.html",
+      "title": "Elon Musk’s X restores services following outage that blocked feeds for thousands",
+      "section": "technology",
+      "publish_date": "2026-03-18T20:44:48+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": false,
+        "relevance_score": 2,
+        "headline_rewrite": "Elon Musk’s X restores services following outage that blocked feeds for thous...",
+        "summary": "X has restored services in India following a widespread outage that left thousands of users unable to access feeds and shared links. According to the outage tracking website Downdetector, more than 2,533 users in India reported problems around 8.19 pm IST. Users reported that while notifications from the platform continued to arrive, feeds failed to refresh, blocking access to new posts and interactions. No official explanation yet The cause of the disruption has not been confirmed by the platform. The outage was not limited to India, with users in the United States also reporting similar...",
+        "key_facts": [
+          "X has restored services in India following a widespread outage that left thousands of users unable to access feeds and shared links.",
+          "According to the outage tracking website Downdetector, more than 2,533 users in India reported problems around 8.19 pm IST."
+        ],
+        "companies_mentioned": [],
+        "sectors": [
+          "Macro & Policy"
+        ],
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Balanced signals (bull=0, bear=0); polarity=0.01",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "wrong",
+          "services",
+          "musks",
+          "feeds",
+          "Macro & Policy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/industry/in-a-push-to-manufacturing-and-industrial-infrastructure-cabinet-clears-projects-worth-45-000-crore-11773841378875.html",
+      "title": "Centre sets stage for Bhavya plug-and-play industrial parks",
+      "section": "industry",
+      "publish_date": "2026-03-18T21:15:31+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 2,
+        "headline_rewrite": "Centre sets stage for Bhavya plug-and-play industrial parks",
+        "summary": "The Bhavya scheme will be implemented in partnership with states and private sector players, building on the experience of industrial smart cities developed under the National Industrial Corridor Development Programme. The parks will range from 100 to 1,000 acres, and receive financial support of up to ₹1 crore per acre provided for core, value-added and social infrastructure. In North Eastern and hilly states with geographical constraints, the minimum size will be 25 acres.",
+        "key_facts": [
+          "₹1 crore per acre provided for core, value-added and social infrastructure.",
+          "The Bhavya scheme will be implemented in partnership with states and private sector players, building on the experience of industrial smart cities developed under the National Industrial Corridor Development Programme.",
+          "The parks will range from 100 to 1,000 acres, and receive financial support of up to ₹1 crore per acre provided for core, value-added and social infrastructure."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "the National Industrial Corridor Development Programme",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Bhavya",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Infrastructure"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=0); polarity=0.07",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "parks",
+          "sets",
+          "plugandplay",
+          "industrial",
+          "Infrastructure"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/opinion/online-views/geography-business-presence-climate-stress-heatwave-heat-island-effect-global-warming-11773747762697.html",
+      "title": "The geography of business presence is being transformed by the reality of climate stress",
+      "section": "opinion",
+      "publish_date": "2026-03-18T16:00:39+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 2,
+        "headline_rewrite": "The geography of business presence is being transformed by the reality of cli...",
+        "summary": "Logistical infrastructure faces a different kind of exposure. Warehouses and distribution hubs are often located on the edges of cities where land is cheaper and access to highways is easier. These areas are often former wetlands or low-lying floodplains. Heavy rainfall can overwhelm drainage systems, cut road access and damage inventory. As supply chains become more time-sensitive, even short disruptions can ripple through corporate operations.",
+        "key_facts": [
+          "Logistical infrastructure faces a different kind of exposure.",
+          "Warehouses and distribution hubs are often located on the edges of cities where land is cheaper and access to highways is easier."
+        ],
+        "companies_mentioned": [],
+        "sectors": [
+          "Infrastructure"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=2); polarity=0.13",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "rainfall",
+          "climate",
+          "wetlands",
+          "transformed",
+          "Infrastructure"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/opinion/online-views/hiring-metoo-men-distressed-assets-paramount-finances-myopic-warner-bros-discovery-hollywood-11773747270868.html",
+      "title": "Hiring #MeToo men as ‘distressed assets’ may help Paramount’s finances but it’s a myopic game to play",
+      "section": "opinion",
+      "publish_date": "2026-03-18T15:00:18+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": false,
+        "relevance_score": 2,
+        "headline_rewrite": "Hiring #MeToo men as ‘distressed assets’ may help Paramount’s finances but it...",
+        "summary": "The second is that Hollywood in many cases seems more willing to grant second chances to men than first opportunities to women. Women held only nine, or 8.1%, of the 111 director roles attached to the top 100 US box office films last year, down from 13.4% in 2024, according to a study by the Annenberg Inclusion Initiative at the University of Southern California. The report also found that films by women received the same ratings from critics as those made by men; films by women of colour were the highest rated overall.",
+        "key_facts": [
+          "8.1%, of the 111 director roles attached to the top 100 US box office films last year, down from 13.",
+          "4% in 2024, according to a study by the Annenberg Inclusion Initiative at the University of Southern California.",
+          "The second is that Hollywood in many cases seems more willing to grant second chances to men than first opportunities to women.",
+          "Women held only nine, or 8.1%, of the 111 director roles attached to the top 100 US box office films last year, down from 13.4% in 2024, according to a study by the Annenberg Inclusion Initiative at the University of Southern California."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Paramount",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the Annenberg Inclusion Initiative",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the University of Southern California",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Macro & Policy"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=0); polarity=0.14",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: rate; 2 financial data points",
+        "action_flags": [],
+        "tags": [
+          "hiring",
+          "women",
+          "second",
+          "finances",
+          "Macro & Policy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/industry/india-fertilizer-imports-west-asia-supply-risk-11773808644252.html",
+      "title": "Why India remains dependent on fertilizer imports",
+      "section": "industry",
+      "publish_date": "2026-03-18T13:02:12+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 2,
+        "headline_rewrite": "Why India remains dependent on fertilizer imports",
+        "summary": "Chakraborty of the Soluble Fertilizer Industry Association said the focus should shift to building domestic technological capabilities. He also called for modernizing the Fertilizer (Control) Order to allow greater flexibility in introducing new formulations and production methods, steps that could spur domestic R&D and widen the range of nutrient solutions available to farmers.",
+        "key_facts": [
+          "Chakraborty of the Soluble Fertilizer Industry Association said the focus should shift to building domestic technological capabilities.",
+          "He also called for modernizing the Fertilizer (Control) Order to allow greater flexibility in introducing new formulations and production methods, steps that could spur domestic R&D and widen the range of nutrient solutions available to farmers."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "the Soluble Fertilizer Industry Association",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=0); polarity=0.21",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "remains",
+          "widen",
+          "technological",
+          "solutions",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/economy/qr-code-shop-verification-consumer-protection-weights-measures-legal-metrology-retail-sector-11773724844089.html",
+      "title": "Shoppers stop and scan: How a simple QR code will help fight overcharging at retail outlets",
+      "section": "economy",
+      "publish_date": "2026-03-17T15:00:18+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 2,
+        "headline_rewrite": "Shoppers stop and scan: How a simple QR code will help fight overcharging at ...",
+        "summary": "Enabling consumers“The QR code-based system will help keep substandard products out of the market, as any business establishment selling such goods can be easily traced and acted against through regular inspections,” the second government official said, asking not to be identified. “The mechanism will also enable consumers to verify whether an outlet is genuine, especially in cases where shops operate using the name of well-known brands.”",
+        "key_facts": [
+          "Enabling consumers\n\n“The QR code-based system will help keep substandard products out of the market, as any business establishment selling such goods can be easily traced and acted against through regular inspections,” the second government official said, asking not to be identified.",
+          "“The mechanism will also enable consumers to verify whether an outlet is genuine, especially in cases where shops operate using the name of well-known brands.”"
+        ],
+        "companies_mentioned": [],
+        "sectors": [
+          "FMCG & Retail"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=1); polarity=0.14",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "shoppers",
+          "second",
+          "qr",
+          "regular",
+          "FMCG & Retail"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/videos/180000-americans-left-u-s-recording-historic-negative-migration-since-1935-explained-11773781132015.html",
+      "title": "180,000+ Americans Left U.S. Recording Historic Negative Migration Since 1935",
+      "section": "videos",
+      "publish_date": "2026-03-18T02:30:11+05:30",
+      "extractedAt": "2026-03-18T17:36:16.288Z",
+      "analysis": {
+        "is_finance_relevant": false,
+        "relevance_score": 2,
+        "headline_rewrite": "180,000+ Americans Left U.S. Recording Historic Negative Migration Since 1935",
+        "summary": "180,000+ Americans Left U.S. Recording Historic Negative Migration Since 1935 | ExplainedA notable demographic shift is emerging in the United States, with recent estimates suggesting a rising number of citizens are relocating overseas for work, lifestyle and cost-related reasons. New reporting indicates that 2025 marked the first year since 1935 in which outward movement by Americans exceeded inward migration.",
+        "key_facts": [
+          "180,000+ Americans Left U.S. Recording Historic Negative Migration Since 1935 | Explained\n\nA notable demographic shift is emerging in the United States, with recent estimates suggesting a rising number of citizens are relocating overseas for work, lifestyle and cost-related reasons.",
+          "New reporting indicates that 2025 marked the first year since 1935 in which outward movement by Americans exceeded inward migration."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Explained",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Macro & Policy"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=1); polarity=0.09",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "watch",
+          "left",
+          "work",
+          "180000",
+          "Macro & Policy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    }
+  ]
+}
