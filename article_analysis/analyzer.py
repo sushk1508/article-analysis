@@ -32,6 +32,7 @@ def build_digest_from_links(
     today_only: bool = False,
     max_articles: int = 25,
     delay: float = 0.35,
+    progress_cb=None,
 ) -> dict[str, Any]:
     """
     links_payload shape:
@@ -48,5 +49,6 @@ def build_digest_from_links(
         today_only=today_only,
         max_articles=max_articles,
         delay=delay,
+        progress_cb=progress_cb,
     )
 

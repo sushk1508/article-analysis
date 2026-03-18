@@ -31,7 +31,16 @@ app.mount("/static", StaticFiles(directory=str(BASE_DIR / "static")), name="stat
 
 
 _job_lock = threading.Lock()
-_job_state: dict[str, Any] = {"running": False, "started_at": None, "finished_at": None, "error": None}
+_job_state: dict[str, Any] = {
+    "running": False,
+    "started_at": None,
+    "finished_at": None,
+    "error": None,
+    "phase": "idle",
+    "current": 0,
+    "total": 0,
+    "url": None,
+}
 
 
 def _run_job(max_articles: int, today_only: bool, delay: float):
@@ -40,17 +49,34 @@ def _run_job(max_articles: int, today_only: bool, delay: float):
         _job_state["started_at"] = datetime.now().isoformat()
         _job_state["finished_at"] = None
         _job_state["error"] = None
+        _job_state["phase"] = "starting"
+        _job_state["current"] = 0
+        _job_state["total"] = 0
+        _job_state["url"] = None
 
     try:
         cookie = os.getenv("LIVEMINT_COOKIE", "")
+        with _job_lock:
+            _job_state["phase"] = "scraping"
         links_payload = scrape_livemint_homepage(cookie=cookie)
+
+        def on_progress(p: dict[str, Any]):
+            with _job_lock:
+                _job_state["phase"] = p.get("phase") or _job_state["phase"]
+                _job_state["current"] = int(p.get("current") or 0)
+                _job_state["total"] = int(p.get("total") or 0)
+                _job_state["url"] = p.get("url")
+
         digest_payload = build_digest_from_links(
             links_payload=links_payload,
             cookie=cookie,
             today_only=today_only,
             max_articles=max_articles,
             delay=delay,
+            progress_cb=on_progress,
         )
+        with _job_lock:
+            _job_state["phase"] = "saving"
         save_digest(digest_payload)
     except Exception as e:
         with _job_lock:
@@ -59,6 +85,7 @@ def _run_job(max_articles: int, today_only: bool, delay: float):
         with _job_lock:
             _job_state["running"] = False
             _job_state["finished_at"] = datetime.now().isoformat()
+            _job_state["phase"] = "idle"
 
 
 @app.get("/", response_class=HTMLResponse)
@@ -105,4 +132,10 @@ def run_now(
 @app.get("/healthz")
 def healthz():
     return {"ok": True}
+
+
+@app.get("/status")
+def status():
+    with _job_lock:
+        return dict(_job_state)
 

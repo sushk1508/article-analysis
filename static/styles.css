@@ -55,4 +55,9 @@ code{background:#f1f5f9;padding:2px 6px;border-radius:6px}
 .chip.blue{background:#eff6ff;border-color:#bfdbfe;color:#1d4ed8}
 .chip.amber{background:#fef3c7;border-color:#fde68a;color:#92400e;font-weight:800}
 .reason{margin-top:10px}
+.progress-wrap{margin-top:14px}
+.progress-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.progress{height:10px;border-radius:999px;background:#eef2ff;border:1px solid #e5e7eb;overflow:hidden}
+.progress-bar{height:100%;background:linear-gradient(90deg,#2563eb,#60a5fa);border-radius:999px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;word-break:break-all}
 

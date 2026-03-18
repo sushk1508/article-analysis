@@ -573,6 +573,7 @@ def build_digest_payload(
     today_only: bool = False,
     max_articles: int = 60,
     delay: float = 0.5,
+    progress_cb=None,
 ) -> dict:
     """
     Core pipeline that returns a digest payload (useful for web apps).
@@ -598,10 +599,24 @@ def build_digest_payload(
     digest = []
     failed = 0
 
+    total = len(articles_meta)
     for i, meta in enumerate(articles_meta, 1):
         url = meta.get("url", "")
         section = meta.get("section", "")
         log.info(f"[{i}/{len(articles_meta)}] {url[:80]}")
+        if progress_cb:
+            try:
+                progress_cb(
+                    {
+                        "phase": "analyzing",
+                        "current": i,
+                        "total": total,
+                        "url": url,
+                        "section": section,
+                    }
+                )
+            except Exception:
+                pass
 
         article_data = fetch_article(url, session_cookie)
         if not article_data:
