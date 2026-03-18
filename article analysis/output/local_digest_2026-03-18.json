@@ -1,0 +1,586 @@
+{
+  "date": "2026-03-18",
+  "generated_at": "2026-03-19T00:34:08.350646",
+  "analyzer": "local_nlp_no_api",
+  "total_analyzed": 10,
+  "failed": 0,
+  "articles": [
+    {
+      "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-live-updates-jerome-powell-fomc-policy-decision-today-dow-jones-futures-donald-trump-18-march-2026-market-11773833760796.html",
+      "title": "US Fed Meeting 2026 LIVE: Powell says will serve as Chair pro-tem if successor not confirmed by May",
+      "section": "market",
+      "publish_date": "2026-03-18T17:18:47+05:30",
+      "extractedAt": "2026-03-18T18:55:24.813225Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 9,
+        "headline_rewrite": "US Fed Meeting 2026 LIVE: Powell says will serve as Chair pro-tem if successo...",
+        "summary": "US Fed Meeting 2026 LIVE: The US Federal Reserve announced its second monetary policy decision for 2026 after a two-day Federal Open Market Committee (FOMC) meeting, keeping its benchmark interest rate steady at 3.5% to 3.75% for the second consecutive time on Wednesday, March 18. US Fed Chair Jerome Powell addressed the media after the meeting to announce the policy decision. The FOMC assessed key economic indicators, including inflation trends and labour market conditions, before announcing its interest rate decision. The US Fed's benchmark interest rate currently stands in the range of...",
+        "key_facts": [
+          "75% for the second consecutive time on Wednesday, March 18.",
+          "US Fed Meeting 2026 LIVE: The US Federal Reserve announced its second monetary policy decision for 2026 after a two-day Federal Open Market Committee (FOMC) meeting, keeping its benchmark interest rate steady at 3.5% to 3.75% for the second consecutive time on Wednesday, March 18.",
+          "The FOMC decision is in line with expectations of experts, who anticipated the US Fed would likely to keep the interest rate unchanged, as markets remain sensitive to oil prices amid the US-Iran war."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Federal Open Market Committee",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "The US Fed's",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Chair",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Fed",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "US Fed Meeting",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "The US Justice Department",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Macro & Policy",
+          "Oil & Gas",
+          "IT & Technology"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=3); polarity=0.08",
+        "market_impact": "high",
+        "market_impact_reasoning": "key triggers: fed, fomc, policy; 2 action flags; 5 financial data points",
+        "action_flags": [
+          "policy_change",
+          "macro_data"
+        ],
+        "tags": [
+          "powell",
+          "live",
+          "2026",
+          "meeting",
+          "Macro & Policy",
+          "Oil & Gas"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/news/world/iran-war-indigo-announces-26-flights-between-dubai-muscat-jeddah-and-delhi-mumbai-kochi-bengaluru-11773846423480.html",
+      "title": "Iran war: IndiGo announces 26 flights between Dubai, Muscat, Jeddah and Delhi, Mumbai, Kochi, Bengaluru",
+      "section": "news",
+      "publish_date": "2026-03-18T20:42:39+05:30",
+      "extractedAt": "2026-03-18T18:55:24.813225Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 8,
+        "headline_rewrite": "Iran war: IndiGo announces 26 flights between Dubai, Muscat, Jeddah and Delhi...",
+        "summary": "AIR CANADA: The Canadian carrier cancelled all flights to Tel Aviv until May 2 and all flights to Dubai until March 28. The restart of its Atlanta to Tel Aviv service has been delayed, with flights to Tel Aviv now paused until August 4 and from Tel Aviv until August 5. FINNAIR: The Finnish carrier cancelled its Dubai flights until March 29 and Doha flights until April 2, continuing to avoid the airspace of Iraq, Iran, Syria and Israel. JAPAN AIRLINES: Japan Airlines suspended scheduled Tokyo-Doha flights until March 31 and Doha-Tokyo flights until April 1. WIZZ AIR: The low-cost airline...",
+        "key_facts": [
+          "The airline informed that following the latest update from the Dubai Civil Aviation Authority, “flight operations to and from Dubai have resumed with effect from 1600 hrs (DXB local time) on 18 March 2026.”\n\n“As part of ongoing efforts to reunite customers with their loved ones, flights mentioned in below table are scheduled to operate tomorrow, in line with prevailing safety conditions and necessary regulatory approvals,” IndiGo posted on X.\n\nIndiGo also advised customers to check their flight status on its website before leaving for the airport for the latest updates.",
+          "Reuters shares update: AEGEAN AIRLINES: Greece's largest carrier cancelled flights to Tel Aviv, Beirut and Amman until April 22, and to Erbil and Baghdad until May 24."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "AIR CANADA",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "AIR FRANCE KLM",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Erbil",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Air France",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Reuters",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the Dubai Civil Aviation Authority",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Aviation",
+          "Oil & Gas",
+          "Banking & Finance"
+        ],
+        "sentiment": "bearish",
+        "sentiment_reasoning": "3 bearish signals vs 0 bullish; polarity=0.19",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [
+          "regulatory_action"
+        ],
+        "tags": [
+          "aviv",
+          "carrier",
+          "dubai",
+          "indigo",
+          "Aviation",
+          "Oil & Gas"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/market/stock-market-news/can-nifty-50-cross-24-000-after-rallying-nearly-3-in-three-sessions-what-tech-charts-signal-11773836894092.html",
+      "title": "Can Nifty 50 cross 24,000 after rallying nearly 3% in three sessions? What tech charts signal",
+      "section": "market",
+      "publish_date": "2026-03-18T18:03:39+05:30",
+      "extractedAt": "2026-03-18T18:55:24.813225Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 7,
+        "headline_rewrite": "Can Nifty 50 cross 24,000 after rallying nearly 3% in three sessions? What te...",
+        "summary": "The Nifty 50 index has been trotting close to the 24,000 mark after back-to-back gains for three consecutive trading sessions this week. Crude oil prices clawed back earlier losses, with Brent crude trading firmly above $103 per barrel. In the first two weeks of March, the Nifty 50 index had crashed 8% as the Middle East conflict intensified. Nifty 50 tech view: Is 24,000 on cards? In order for the Nifty 50 to gradually move towards 24,000, prices need to surpass the 23850 level convincingly.",
+        "key_facts": [
+          "20% of the global crude oil passes.",
+          "70% this year, and higher for longer crude prices can hurt Asian economies significantly, including India, which relies heavily on the Middle East for its oil imports.",
+          "8% as the Middle East conflict intensified.",
+          "Crude oil prices clawed back earlier losses, with Brent crude trading firmly above $103 per barrel.",
+          "The conflict between the US and Iran has disrupted the Strait of Hormuz, a narrow passage through which 20% of the global crude oil passes."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Capital Services Limited",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "LKP Securities",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Brent",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Rupak De",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Nifty",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "EMA",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Oil & Gas",
+          "IT & Technology",
+          "IPO & Capital Markets"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=9, bear=8); polarity=-0.15",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: nifty, crude; 4 financial data points",
+        "action_flags": [],
+        "tags": [
+          "oil",
+          "signal",
+          "index",
+          "sessions",
+          "Oil & Gas",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/news/world/us-iran-war-day-3-live-updates-israel-hezbollah-lebanon-khamenei-death-trump-gulf-strike-march-2-2026-uae-dubai-pm-modi-11772423158911.html",
+      "title": "US Iran War News LIVE: Pete Hegseth says operation had ‘clear, decisive mission’ to ‘destroy missile threat’ from Tehran",
+      "section": "news",
+      "publish_date": "2026-03-02T09:41:12+05:30",
+      "extractedAt": "2026-03-18T18:55:24.813225Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 6,
+        "headline_rewrite": "US Iran War News LIVE: Pete Hegseth says operation had ‘clear, decisive missi...",
+        "summary": "Meanwhile, a new front has opened on Day 3 of the conflict between the US-Israel and Iran. Iran-backed group Hezbollah launched strikes in Israel on Monday in response to the killing of Supreme Leader Ayatollah Ali Khamenei. At least 31 people were killed in Israeli strikes on Lebanon after Hezbollah attack, according to Lebanon's Health Ministry. Track Flight Status LIVE Updates March 2 hereThe fallout of the conflict was also seen in parts of the UAE, as Tehran launched attacks in retaliation for the Israel-US strikes. Stay tuned to this LIVE blog for all the latest updates on the conflict...",
+        "key_facts": [
+          "US-Iran News Today: Saudi Arabia's state oil giant Aramco has shut down its Ras Tanura refinery as a precautionary measure after it was hit by a drone, an industry source told Reuters on Monday, adding that the situation was under control.",
+          "Iran-backed group Hezbollah launched strikes in Israel on Monday in response to the killing of Supreme Leader Ayatollah Ali Khamenei."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Committee",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Health Ministry",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Aramco",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Reuters",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "UAE",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the Cabinet Committee on Security",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Oil & Gas",
+          "IT & Technology",
+          "IPO & Capital Markets"
+        ],
+        "sentiment": "bearish",
+        "sentiment_reasoning": "5 bearish signals vs 0 bullish; polarity=0.07",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "live",
+          "uae",
+          "hegseth",
+          "threat",
+          "Oil & Gas",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/companies/people/he-dropped-out-of-college-at-33-this-indian-edtech-co-founder-joins-forbes-worlds-billionaires-list-2026-11773839459456.html",
+      "title": "He dropped out of college - at 34, this Indian edtech co-founder joins Forbes World's Billionaires List 2026",
+      "section": "companies",
+      "publish_date": "2026-03-18T19:40:15+05:30",
+      "extractedAt": "2026-03-18T18:55:24.813225Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 6,
+        "headline_rewrite": "He dropped out of college - at 34, this Indian edtech co-founder joins Forbes...",
+        "summary": "Where does Pandey rank on Forbes 2026 Billionaires List? At the age of 34, Alakh Pandey debuts on the Forbes Billionaires list at a global rank of 3332. PhysicsWallah IPO PhysicsWallah made a strong listing on the Indian stock markets – listing at a 33% premium over the IPO price of ₹109 per share. In 2016, Alakh Pandey launched his YouTube channel, PhysicsWallah, and ventured into the edtech industry through an online platform. Soon after the YouTube channel, Pandey started to gain popularity among students who were aspiring to secure a seat at IITs across the nation.",
+        "key_facts": [
+          "229 billionaires that India produced this year, are PhysicsWallah cofounders Alakh Pandey and Prateek Boob, who made their debut in the list after their edtech firm went public last year.",
+          "2026 Billionaires List? At the age of 34, Alakh Pandey debuts on the Forbes Billionaires list at a global rank of 3332.",
+          "And among the record 229 billionaires that India produced this year, are PhysicsWallah cofounders Alakh Pandey and Prateek Boob, who made their debut in the list after their edtech firm went public last year.",
+          "PhysicsWallah IPO PhysicsWallah made a strong listing on the Indian stock markets – listing at a 33% premium over the IPO price of ₹109 per share."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "Divi",
+            "ticker": "DIVISLAB",
+            "exchange": "NSE"
+          },
+          {
+            "name": "IPO",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "the World’s Billionaires",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Harcourt Butler Technical University",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Forbes Billionaires",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Bachelor",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology",
+          "IPO & Capital Markets",
+          "FMCG & Retail"
+        ],
+        "sentiment": "bullish",
+        "sentiment_reasoning": "4 bullish signals vs 0 bearish; polarity=0.00",
+        "market_impact": "medium",
+        "market_impact_reasoning": "key triggers: ipo, rate; 8 financial data points",
+        "action_flags": [],
+        "tags": [
+          "dropped",
+          "worth",
+          "list",
+          "cofounder",
+          "IT & Technology",
+          "IPO & Capital Markets"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/news/world/has-the-moon-been-sighted-today-in-saudi-uae-will-eid-be-celebrated-tomorrow-11773844957164.html",
+      "title": "Has the moon been sighted today in Saudi, UAE? Will Eid be celebrated tomorrow?",
+      "section": "news",
+      "publish_date": "2026-03-18T20:31:45+05:30",
+      "extractedAt": "2026-03-18T18:55:24.813225Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "Has the moon been sighted today in Saudi, UAE? Will Eid be celebrated tomorrow?",
+        "summary": "Eid al-Fitr is celebrated the day after the crescent is sighted. In Saudi Arabia, Ramadan began on 18 February, and Wednesday marks exactly one month since the holy period of fasting began. The UAE has not yet made any official announcement about when Eid al-Fitr will be celebrated in the nation. Once the crescent moon is sighted in Saudi Arabia, authorities in India get a timeline to announce Eid al-Fitr 2026. If the moon is sighted in India on Thursday, 19 March, evening, Eid al-Fitr will be celebrated on Friday, 20 March, aligning with Saudi Arabia.",
+        "key_facts": [
+          "A team of 11 observers, led by noted moon-sighter Abdullah Al-Khudairi, had gathered at the Hawtat Sudair Observatory in Riyadh to look for the crescent.",
+          "According to a report by Gulf News, the Shawwal crescent for 1447 AH was not sighted anywhere in Saudi Arabia on Wednesday."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "UAE",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Gulf News",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Macro & Policy",
+          "Infrastructure",
+          "IPO & Capital Markets"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=0); polarity=0.28",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "uae",
+          "celebrated",
+          "arabia",
+          "today",
+          "Macro & Policy",
+          "Infrastructure"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/economy/west-asia-conflict-fertilizer-supply-india-11773813834672.html",
+      "title": "Fuel, fertilizer, and food: The long tail of Iran conflict for India",
+      "section": "economy",
+      "publish_date": "2026-03-18T13:14:03+05:30",
+      "extractedAt": "2026-03-18T18:55:24.813225Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 5,
+        "headline_rewrite": "Fuel, fertilizer, and food: The long tail of Iran conflict for India",
+        "summary": "As gas availability shrinks, fertilizer output is likely to come under pressure even as supplies from the region face disruption. While government policy shields farmers from price volatility, higher global prices feed directly into the subsidy bill. The experience of the Russia-Ukraine war showed how such shocks can also spill into food inflation.",
+        "key_facts": [
+          "As gas availability shrinks, fertilizer output is likely to come under pressure even as supplies from the region face disruption.",
+          "While government policy shields farmers from price volatility, higher global prices feed directly into the subsidy bill."
+        ],
+        "companies_mentioned": [],
+        "sectors": [
+          "Macro & Policy",
+          "Oil & Gas"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=3); polarity=0.07",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "fuel",
+          "subsidy",
+          "food",
+          "shields",
+          "Macro & Policy",
+          "Oil & Gas"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/news/world/iran-intel-minister-esmail-khatib-killed-in-strikes-confirms-israel-president-who-was-he-11773851657863.html",
+      "title": "Iran Intel Minister Esmail Khatib killed in Israeli strikes, confirms President Pezeshkian — who was he?",
+      "section": "news",
+      "publish_date": "2026-03-18T22:10:59+05:30",
+      "extractedAt": "2026-03-18T18:55:24.813225Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 4,
+        "headline_rewrite": "Iran Intel Minister Esmail Khatib killed in Israeli strikes, confirms Preside...",
+        "summary": "Iran confirmed the killing of its intelligence minister Esmail Khatib on Wednesday. Why did Israel kill Esmail Khatib? Israel killed Iran's intelligence minister Esmail Khatib just a day after killing its powerful security chief Ali Larijani. Who was Esmail Khatib? Esmaeil Khatib has served as Iran’s Intelligence Minister since August 2021, The Sunday Guardian reported.",
+        "key_facts": [
+          "Israel killed Iran's intelligence minister Esmail Khatib just a day after killing its powerful security chief Ali Larijani.",
+          "It declared on Wednesday that its military is authorised to kill any senior Islamic Republic figure it gets in its sights."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "The Israel Defence Forces",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "LPG",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Defence",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "The Sunday Guardian",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "Intel",
+            "ticker": "",
+            "exchange": ""
+          },
+          {
+            "name": "The Iranian Ministry of Intelligence",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "Power & Energy",
+          "Oil & Gas",
+          "Macro & Policy"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=1, bear=2); polarity=0.13",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "esmail",
+          "israel",
+          "killing",
+          "intelligence",
+          "Power & Energy",
+          "Oil & Gas"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/technology/tech-news/is-x-down-thousands-of-users-report-issues-with-app-and-website-11773846700274.html",
+      "title": "Elon Musk’s X restores services following outage that blocked feeds for thousands",
+      "section": "technology",
+      "publish_date": "2026-03-18T20:44:48+05:30",
+      "extractedAt": "2026-03-18T18:55:24.813225Z",
+      "analysis": {
+        "is_finance_relevant": false,
+        "relevance_score": 2,
+        "headline_rewrite": "Elon Musk’s X restores services following outage that blocked feeds for thous...",
+        "summary": "X has restored services in India following a widespread outage that left thousands of users unable to access feeds and shared links. According to the outage tracking website Downdetector, more than 2,533 users in India reported problems around 8.19 pm IST. Users reported that while notifications from the platform continued to arrive, feeds failed to refresh, blocking access to new posts and interactions. No official explanation yet The cause of the disruption has not been confirmed by the platform. The outage was not limited to India, with users in the United States also reporting similar...",
+        "key_facts": [
+          "X has restored services in India following a widespread outage that left thousands of users unable to access feeds and shared links.",
+          "According to the outage tracking website Downdetector, more than 2,533 users in India reported problems around 8.19 pm IST."
+        ],
+        "companies_mentioned": [],
+        "sectors": [
+          "Macro & Policy"
+        ],
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Balanced signals (bull=0, bear=0); polarity=0.01",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "elon",
+          "issues",
+          "platform",
+          "blocked",
+          "Macro & Policy"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    },
+    {
+      "url": "https://www.livemint.com/economy/india-pushes-global-framework-cut-remittance-costs-wto-meet-11773759696297.html",
+      "title": "India joins push to cut remittance costs ahead of WTO ministerial meet",
+      "section": "economy",
+      "publish_date": "2026-03-18T09:00:33+05:30",
+      "extractedAt": "2026-03-18T18:55:24.813225Z",
+      "analysis": {
+        "is_finance_relevant": true,
+        "relevance_score": 2,
+        "headline_rewrite": "India joins push to cut remittance costs ahead of WTO ministerial meet",
+        "summary": "“The demand for reducing remittance costs is growing as high transaction fees continue to limit the full benefit of these flows for developing economies. Bringing down these costs will ensure that more money reaches households, while also supporting financial inclusion and greater use of formal channels,” said Sumita Dawra, former labour secretary and former special secretary at the department for promotion of industry and internal trade.",
+        "key_facts": [
+          "“The demand for reducing remittance costs is growing as high transaction fees continue to limit the full benefit of these flows for developing economies.",
+          "Bringing down these costs will ensure that more money reaches households, while also supporting financial inclusion and greater use of formal channels,” said Sumita Dawra, former labour secretary and former special secretary at the department for promotion of industry and internal trade."
+        ],
+        "companies_mentioned": [
+          {
+            "name": "WTO",
+            "ticker": "",
+            "exchange": ""
+          }
+        ],
+        "sectors": [
+          "IT & Technology"
+        ],
+        "sentiment": "mixed",
+        "sentiment_reasoning": "Mixed signals (bull=0, bear=1); polarity=0.18",
+        "market_impact": "low",
+        "market_impact_reasoning": "limited market-moving signals",
+        "action_flags": [],
+        "tags": [
+          "reaches",
+          "india",
+          "trade",
+          "ministerial",
+          "IT & Technology"
+        ],
+        "_analyzer": "local_nlp"
+      }
+    }
+  ]
+}

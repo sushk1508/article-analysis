@@ -1,0 +1,2256 @@
+{
+  "extractedAt": "2026-03-18T18:55:24.813225Z",
+  "date": "2026-03-18",
+  "articles": [
+    {
+      "title": "View Market Dashboard",
+      "url": "https://www.livemint.com/market/market-stats",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Home",
+      "url": "https://www.livemint.com",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Markets",
+      "url": "https://www.livemint.com/market",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Stock Markets",
+      "url": "https://www.livemint.com/market/stock-market-news",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "IPO",
+      "url": "https://www.livemint.com/market/ipo",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "US Markets",
+      "url": "https://www.livemint.com/market/us-market",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Mark to Market",
+      "url": "https://www.livemint.com/market/mark-to-market",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Bonds",
+      "url": "https://www.livemint.com/market/bonds",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Commodities",
+      "url": "https://www.livemint.com/market/commodities",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Cryptocurrency",
+      "url": "https://www.livemint.com/market/cryptocurrency",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Index pages",
+      "url": "https://www.livemint.com/market/india-indices",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Gold",
+      "url": "https://www.livemint.com/gold-prices",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Silver",
+      "url": "https://www.livemint.com/silver-prices",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Petrol",
+      "url": "https://www.livemint.com/fuel-prices-petrol",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Diesel",
+      "url": "https://www.livemint.com/fuel-prices-diesel",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "News",
+      "url": "https://www.livemint.com/news",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "India",
+      "url": "https://www.livemint.com/news/india",
+      "isToday": false,
+      "dateHint": "",
+      "section": "news",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "World",
+      "url": "https://www.livemint.com/news/world",
+      "isToday": false,
+      "dateHint": "",
+      "section": "news",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "WSJ",
+      "url": "https://www.livemint.com/wsj",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Economist",
+      "url": "https://www.livemint.com/economist",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "US News",
+      "url": "https://www.livemint.com/news/us-news",
+      "isToday": false,
+      "dateHint": "",
+      "section": "news",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Trends",
+      "url": "https://www.livemint.com/news/trends",
+      "isToday": false,
+      "dateHint": "",
+      "section": "news",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Premium",
+      "url": "https://www.livemint.com/premium",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "e-paper",
+      "url": "https://epaper.livemint.com/Home/ArticleView?utm_source=LM_Desk_Header&utm_medium=LM_desk_top_nav&utm_campaign=Ref",
+      "isToday": false,
+      "dateHint": "",
+      "section": "Home",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Barron's",
+      "url": "https://www.livemint.com/barrons",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Companies",
+      "url": "https://www.livemint.com/premium?q=companies",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Technology",
+      "url": "https://www.livemint.com/premium?q=technology",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Markets",
+      "url": "https://www.livemint.com/premium?q=markets",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Personal Finance",
+      "url": "https://www.livemint.com/premium?q=personal-finance",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Mutual Funds",
+      "url": "https://www.livemint.com/premium?q=mutual-funds",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Insurance",
+      "url": "https://www.livemint.com/premium?q=insurance",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Auto",
+      "url": "https://www.livemint.com/premium?q=auto",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Industry",
+      "url": "https://www.livemint.com/premium?q=industry",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Lounge",
+      "url": "https://www.livemint.com/mint-lounge",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Opinion",
+      "url": "https://www.livemint.com/opinion",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Latest News",
+      "url": "https://www.livemint.com/latest-news",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Companies",
+      "url": "https://www.livemint.com/companies",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Start-ups",
+      "url": "https://www.livemint.com/companies/start-ups",
+      "isToday": false,
+      "dateHint": "",
+      "section": "companies",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Company Results",
+      "url": "https://www.livemint.com/companies/company-results",
+      "isToday": false,
+      "dateHint": "",
+      "section": "companies",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "People",
+      "url": "https://www.livemint.com/companies/people",
+      "isToday": false,
+      "dateHint": "",
+      "section": "companies",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Money",
+      "url": "https://www.livemint.com/money",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance",
+      "isToday": false,
+      "dateHint": "",
+      "section": "money",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Insurance",
+      "url": "https://www.livemint.com/insurance/news",
+      "isToday": false,
+      "dateHint": "",
+      "section": "insurance",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Ask Mint Money",
+      "url": "https://www.livemint.com/money/ask-mint-money",
+      "isToday": false,
+      "dateHint": "",
+      "section": "money",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Mutual Funds",
+      "url": "https://www.livemint.com/mutual-fund",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "MyMint",
+      "url": "https://www.livemint.com/mymint",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "US Fed Meeting",
+      "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-live-updates-jerome-powell-fomc-policy-decision-today-dow-jones-futures-donald-trump-18-march-2026-market-11773833760796.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Technology",
+      "url": "https://www.livemint.com/technology",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Gadgets",
+      "url": "https://www.livemint.com/technology/gadgets",
+      "isToday": false,
+      "dateHint": "",
+      "section": "technology",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Tech Reviews",
+      "url": "https://www.livemint.com/technology/tech-reviews",
+      "isToday": false,
+      "dateHint": "",
+      "section": "technology",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Mint Hindi",
+      "url": "https://www.livemint.com/hindi",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Election 2026",
+      "url": "https://www.livemint.com/elections",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Sports",
+      "url": "https://www.livemint.com/sports",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Cricket News",
+      "url": "https://www.livemint.com/sports/cricket-news/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "sports",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "T20 World Cup",
+      "url": "https://www.livemint.com/sports/cricket-news/t20-world-cup",
+      "isToday": false,
+      "dateHint": "",
+      "section": "sports",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "T20 WC Points Table",
+      "url": "https://www.livemint.com/sports/cricket-news/t20-world-cup-points-table",
+      "isToday": false,
+      "dateHint": "",
+      "section": "sports",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Most Runs in T20 World Cup",
+      "url": "https://www.livemint.com/sports/cricket-news/t20-world-cup-most-runs",
+      "isToday": false,
+      "dateHint": "",
+      "section": "sports",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Most Wickets in T20 World Cup",
+      "url": "https://www.livemint.com/sports/cricket-news/t20-world-cup-most-wickets",
+      "isToday": false,
+      "dateHint": "",
+      "section": "sports",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Science",
+      "url": "https://www.livemint.com/science",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Health",
+      "url": "https://www.livemint.com/science/health",
+      "isToday": false,
+      "dateHint": "",
+      "section": "science",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Entertainment",
+      "url": "https://www.livemint.com/entertainment",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "IFSC Code Finder",
+      "url": "https://www.livemint.com/ifsc-code",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Income Tax Calculator",
+      "url": "https://www.livemint.com/tools-calculators/income-tax-calculator",
+      "isToday": false,
+      "dateHint": "",
+      "section": "tools-calculators",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Gold Rate in Delhi",
+      "url": "https://www.livemint.com/gold-prices/delhi",
+      "isToday": false,
+      "dateHint": "",
+      "section": "gold-prices",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Gold Rate Hyderabad",
+      "url": "https://www.livemint.com/gold-prices/hyderabad",
+      "isToday": false,
+      "dateHint": "",
+      "section": "gold-prices",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Silver Rate in Delhi",
+      "url": "https://www.livemint.com/silver-prices/delhi",
+      "isToday": false,
+      "dateHint": "",
+      "section": "silver-prices",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Silver Rate in Bangalore",
+      "url": "https://www.livemint.com/silver-prices/bangalore",
+      "isToday": false,
+      "dateHint": "",
+      "section": "silver-prices",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "US",
+      "url": "https://www.livemint.com/us",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "US Trending",
+      "url": "https://www.livemint.com/us/trending",
+      "isToday": false,
+      "dateHint": "",
+      "section": "us",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Hollywood",
+      "url": "https://www.livemint.com/us/hollywood",
+      "isToday": false,
+      "dateHint": "",
+      "section": "us",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Business",
+      "url": "https://www.livemint.com/us/business",
+      "isToday": false,
+      "dateHint": "",
+      "section": "us",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "About us",
+      "url": "https://www.livemint.com/about-us",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Subscriber terms of use",
+      "url": "https://www.livemint.com/subscriber-terms",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Privacy Policy",
+      "url": "https://www.livemint.com/privacy-policy",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Terms of Use",
+      "url": "https://www.livemint.com/terms-of-use",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Disclaimer",
+      "url": "https://www.livemint.com/disclaimer",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Mint code",
+      "url": "https://www.livemint.com/mint-code",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Cookie Policy",
+      "url": "https://www.livemint.com/cookie-policy",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Code of ethics",
+      "url": "https://www.livemint.com/code-of-ethics",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Sitemap",
+      "url": "https://www.livemint.com/sitemaps",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Contact Us",
+      "url": "https://www.livemint.com/contact-us",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Nifty 50",
+      "url": "https://www.livemint.com/market/nifty-50-coverage",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Auto News",
+      "url": "https://www.livemint.com/auto-news",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "US Iran News",
+      "url": "https://www.livemint.com/news/world/us-iran-war-day-3-live-updates-israel-hezbollah-lebanon-khamenei-death-trump-gulf-strike-march-2-2026-uae-dubai-pm-modi-11772423158911.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "news",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "REITS",
+      "url": "https://www.livemint.com/market/real-estate-investment-trusts-reits",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Can Nifty 50 cross 24,000 after rallying nearly 3% in three sessions?",
+      "url": "https://www.livemint.com/market/stock-market-news/can-nifty-50-cross-24-000-after-rallying-nearly-3-in-three-sessions-what-tech-charts-signal-11773836894092.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Iran war: IndiGo announces 26 flights between India, West Asia — Details",
+      "url": "https://www.livemint.com/news/world/iran-war-indigo-announces-26-flights-between-dubai-muscat-jeddah-and-delhi-mumbai-kochi-bengaluru-11773846423480.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "news",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Musk’s X restores services following outage that blocked feeds for thousands",
+      "url": "https://www.livemint.com/technology/tech-news/is-x-down-thousands-of-users-report-issues-with-app-and-website-11773846700274.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "technology",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Has the moon been sighted today in Saudi, UAE? Eid to be celebrated tomorrow?",
+      "url": "https://www.livemint.com/news/world/has-the-moon-been-sighted-today-in-saudi-uae-will-eid-be-celebrated-tomorrow-11773844957164.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "news",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Once a college dropout, this 34-year-old debuts on Forbes Billionaires List",
+      "url": "https://www.livemint.com/companies/people/he-dropped-out-of-college-at-33-this-indian-edtech-co-founder-joins-forbes-worlds-billionaires-list-2026-11773839459456.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "companies",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Iran Intel Minister Esmail Khatib killed in Israeli strikes — who was he?",
+      "url": "https://www.livemint.com/news/world/iran-intel-minister-esmail-khatib-killed-in-strikes-confirms-israel-president-who-was-he-11773851657863.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "news",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/economy/west-asia-conflict-fertilizer-supply-india-11773813834672.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "economy",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/economy/india-pushes-global-framework-cut-remittance-costs-wto-meet-11773759696297.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "economy",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/news/india/60-seats-on-flights-made-free-same-pnr-passengers-seated-together-centre-issues-new-norms-for-air-travel-11773807579732.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "news",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Delhi weather impacts flights! IndiGo, SpiceJet, Air India release advisory",
+      "url": "https://www.livemint.com/news/india/delhi-weather-impacts-flights-indigo-spicejet-air-india-release-advisory-check-status-here-heavy-rainfall-bengaluru-11773849205667.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "news",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Amid cooking gas crunch, govt to incentivize states for promoting PNG adoption",
+      "url": "https://www.livemint.com/news/india/lpg-shortage-incentivize-states-png-adoption-west-asia-war-11773839575948.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "news",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Delhi weather turns wild: Sandstorm, thunderstorm, rain lash city; more likely",
+      "url": "https://www.livemint.com/news/india/delhi-weather-turns-wild-sandstorm-thunderstorm-rain-lash-city-more-showers-predicted-over-next-3-days-11773840340313.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "news",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "US-IRAN War Live",
+      "url": "https://www.livemint.com/news/world/dubai-abu-dhabi-uae-kuwait-middle-east-gulf-news-live-us-israel-iran-war-oil-price-strait-of-hormuz-latest-news-march-10-11773110004841.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "news",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/industry/in-a-push-to-manufacturing-and-industrial-infrastructure-cabinet-clears-projects-worth-45-000-crore-11773841378875.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "industry",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/companies/news/nazara-tech-bluetile-bestplay-acquisition-gaming-industry-india-11773838597708.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "companies",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/technology/nvidia-ai-chip-groq3-vera-rubin-chip-ai-strategy-india-11773832650435.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "technology",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/companies/byd-plans-double-digit-growth-india-ev-market-11773826480323.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "companies",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/companies/start-ups/upgrad-unacademy-acquisition-deal-break-fee-investor-implications-11773823652011.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "companies",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/opinion/online-views/geography-business-presence-climate-stress-heatwave-heat-island-effect-global-warming-11773747762697.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "opinion",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/money/personal-finance/travel-insurance-india-flight-cancellations-iran-us-war-11773824849968.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "money",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/opinion/online-views/hiring-metoo-men-distressed-assets-paramount-finances-myopic-warner-bros-discovery-hollywood-11773747270868.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "opinion",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/market/mark-to-market/eternal-share-price-zomato-blinkit-quick-commerce-india-food-delivery-11773820938863.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/opinion/online-views/eichengreen-geo-economic-warriors-weapon-financial-systems-albert-hirschman-trade-flows-critical-supplies-financial-11773747103086.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "opinion",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/money/should-you-sell-stocks-market-crash-india-11773812850494.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "money",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/market/stock-market-news/psu-stocks-skid-as-west-asia-tensions-spark-6-trillion-wipeout-11773815325846.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/industry/india-fertilizer-imports-west-asia-supply-risk-11773808644252.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "industry",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://epaper.livemint.com/?utm_source=LM_HP_Banner&utm_medium=LM_HP_Banner&utm_campaign=Ref",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Nvidia’s next act will be its biggest—and toughest",
+      "url": "https://www.livemint.com/companies/nvidias-next-act-will-be-its-biggest-and-toughest-11773830389808.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "companies",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Asian refiners lock in Russian crude early amid Middle East shortages",
+      "url": "https://www.livemint.com/market/commodities/asian-refiners-lock-in-russian-crude-early-amid-middle-east-shortages-11773829314619.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Why your private banker is now handling your travel and shopping needs",
+      "url": "https://www.livemint.com/global/why-your-private-banker-is-now-handling-your-travel-and-shopping-needs-11773798819774.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "global",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Russia is sharing satellite imagery and drone technology with Iran",
+      "url": "https://www.livemint.com/global/russia-is-sharing-satellite-imagery-and-drone-technology-with-iran-11773797397177.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "global",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Gulf states want the US to cripple Iranian regime before ending war",
+      "url": "https://www.livemint.com/global/gulf-states-want-the-us-to-cripple-iranian-regime-before-ending-war-11773796777353.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "global",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "US Fed keeps rates unchanged for second straight meeting at 3.5%–3.75%",
+      "url": "https://www.livemint.com/market/stock-market-news/us-fed-keeps-rates-unchanged-for-second-straight-meeting-at-3-5-3-75-signals-one-rate-cut-this-year-5-key-takeaways-11773855402186.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Wall Street edges lower after producer prices data, Fed rate decision in focus",
+      "url": "https://www.livemint.com/market/stock-market-news/wall-street-edges-lower-after-producer-prices-data-fed-rate-decision-in-focus-11773841013314.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Vedanta board to meet on this date to consider third interim dividend for FY26",
+      "url": "https://www.livemint.com/market/stock-market-news/vedanta-board-to-meet-on-this-date-to-consider-third-interim-dividend-for-fy26-11773849555916.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/market/market-stats/stocks-jbm-auto-ltd-share-price-nse-bse-s0004187",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/market/market-stats/stocks-mmtc-share-price-nse-bse-s0003249",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/market/market-stats/stocks-olectra-greentech-share-price-nse-bse-s0003338",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/market/market-stats/stocks-chennai-petroleum-corporation-share-price-nse-bse-s0003375",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/market/market-stats/stocks-iti-share-price-nse-bse-s0003286",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/market/market-stats/stocks-mangalore-refinery-and-petrochemicals-ltd-share-price-nse-bse-s0003326",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/market/market-stats/stocks-vodafone-idea-share-price-nse-bse-s0003014",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/market/market-stats/stocks-ola-electric-mobility-share-price-nse-bse-s0005881",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/market/market-stats/stocks-tata-steel-share-price-nse-bse-s0003026",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/market/market-stats/stocks-cipla-share-price-nse-bse-s0003049",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/market/market-stats/stocks-tata-chemicals-share-price-nse-bse-s0003100",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/market/market-stats/stocks-reliance-infrastructure-share-price-nse-bse-s0003245",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Stock Market today",
+      "url": "https://www.livemint.com/market/stock-market-news/sensex-today-stock-market-today-gift-nifty-us-iran-war-gold-rate-today-silver-rate-crude-oil-prices-rupee-17-march-2026-11773711882917.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Rajputana Stainless IPO",
+      "url": "https://www.livemint.com/market/ipo/rajputana-stainless-ipo-allotment-date-likely-today-gmp-steps-to-check-allotment-status-online-11773717753353.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Gold price today",
+      "url": "https://www.livemint.com/market/commodities/gold-price-today-rate-rises-on-mcx-us-iran-war-dollars-weakness-fuel-safe-haven-demand-us-fed-meeting-in-focus-11773718130833.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Stocks to buy",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-today-trade-setup-for-gift-nifty-50-us-iran-war-india-vix-to-gold-silver-rates-8-stocks-to-buy-or-sell-11773712411605.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/money/personal-finance/crude-hovers-near-108-amid-us-iran-conflict-how-could-oil-volatility-affect-your-investment-portfolio-11773839933557.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "money",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "8th Pay Commission extends feedback deadline: What it means for salary, pension",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-extends-deadline-to-march-31-what-it-means-for-your-salary-pension-and-allowances-11773827148783.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "money",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "New HRA rules from 1 April  — what changes for landlords and tenants",
+      "url": "https://www.livemint.com/money/personal-finance/claiming-hra-new-rental-rules-kick-in-from-1-april-what-are-the-changes-and-what-happens-if-they-are-ignored-11773820799330.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "money",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Returns Calculator",
+      "url": "https://www.livemint.com/tools-calculators/returns-calculator",
+      "isToday": false,
+      "dateHint": "",
+      "section": "tools-calculators",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Sip Calculator",
+      "url": "https://www.livemint.com/tools-calculators/sip-calculator",
+      "isToday": false,
+      "dateHint": "",
+      "section": "tools-calculators",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "EMI Calculator",
+      "url": "https://www.livemint.com/tools-calculators/emi-calculator",
+      "isToday": false,
+      "dateHint": "",
+      "section": "tools-calculators",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Retirement Planner",
+      "url": "https://www.livemint.com/tools-calculators/retirement-planner",
+      "isToday": false,
+      "dateHint": "",
+      "section": "tools-calculators",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "ICICI Bank Minimum Balance",
+      "url": "https://www.livemint.com/industry/banking/icici-bank-revises-minimum-balance-requirement-after-backlash-here-are-the-new-rules-11755098945494.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "industry",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Credit Cards",
+      "url": "https://www.livemint.com/money/personal-finance/these-5-credit-cards-give-cashback-offers-to-the-cardholders-11751070551430.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "money",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Health Insurance",
+      "url": "https://www.livemint.com/money/personal-finance/health-insurance-policy-pre-existing-disease-insurance-claim-rejection-medical-history-in-insurance-11751175664937.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "money",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Elon Musk's X limits ‘dislike button’ to verified users to curb spam bots",
+      "url": "https://www.livemint.com/technology/tech-news/elon-musks-x-limits-dislike-button-to-verified-users-to-curb-spam-bots-11773849345782.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "technology",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Want QLED TV for better viewing? Choose from top 9 options",
+      "url": "https://www.livemint.com/technology/gadgets/want-qled-tv-for-better-viewing-choose-from-top-8-options-11700724507952.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "technology",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Videos",
+      "url": "https://www.livemint.com/videos",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/videos/166-trillion-made-in-india-drone-market-india-targets-china-under-new-manufacturing-push-11773781233307.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "videos",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/videos/180000-americans-left-u-s-recording-historic-negative-migration-since-1935-explained-11773781132015.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "videos",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/videos/mark-carney-discusses-dhurandhar-with-finlands-president-during-morning-run-watch-11773766182015.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "videos",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/videos/from-black-rain-to-oil-fires-iran-war-triggers-generational-public-health-environmental-crisis-11773766111872.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "videos",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/videos/netanyahus-new-video-fuels-fresh-ai-slop-speculations-online-details-11773766014954.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "videos",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Industry",
+      "url": "https://www.livemint.com/industry",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/industry/banking/hdfc-bank-chair-atanu-chakraborty-resigns-citing-certain-practices-incongruent-with-his-values-11773856350881.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "industry",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Print continues to command trust, deep engagement over TV, digital",
+      "url": "https://www.livemint.com/industry/print-trust-engagement-tv-online-news-digital-survey-inteliphyle-11773826942167.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "industry",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Delhi HC settles 20-year battle over Latin American Pisco brandy",
+      "url": "https://www.livemint.com/industry/pisco-peru-chile-delhi-high-court-ruling-11773810998181.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "industry",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Economy",
+      "url": "https://www.livemint.com/economy",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/economy/indias-net-direct-tax-collections-rise-7-2-to-22-80-trillion-11773855809427.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "economy",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "What happens at the Fed if Kevin Warsh isn’t confirmed by May 15",
+      "url": "https://www.livemint.com/economy/what-happens-at-the-fed-if-kevin-warsh-isn-t-confirmed-by-may-15-11773847660681.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "economy",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Oil prices down 1% as US crude inventories rise; supply concerns persist",
+      "url": "https://www.livemint.com/economy/crude-oil-prices-india-west-asia-conflict-us-inventories-brent-exports-iran-11773805286466.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "economy",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Politics",
+      "url": "https://www.livemint.com/politics",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/politics/was-in-forced-and-abusive-marriage-with-congress-ex-pm-gowda-hits-back-at-kharge-over-love-jibe-rajya-sabha-polls-11773851510721.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "politics",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Parliament will function this weekend in lieu of Eid, Ugadi holidays",
+      "url": "https://www.livemint.com/politics/news/eid-in-saudi-arabia-parliament-will-sit-over-the-next-weekend-in-lieu-of-eid-ul-fitr-2026-ugadi-holidays-ramadan-moon-11773843255667.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "politics",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Assam Cong in crisis? MP Pradyut Bordoloi switches to BJP ahead of April Polls",
+      "url": "https://www.livemint.com/politics/pradyut-bordoloi-joins-bjp-congress-loses-nagaon-mp-weeks-before-assam-assembly-elections-11773818042172.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "politics",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "‘Sham’ and ‘rubber-stamp’: How media framed North Korea’s 99.93% election result",
+      "url": "https://www.livemint.com/politics/sham-and-rubber-stamp-how-media-framed-north-korea-s-99-93-election-result-backing-kim-jong-un-regime-11773798919298.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "politics",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/opinion/online-views/pride-ai-powerful-force-doom-collective-wisdom-tech-bros-technology-artificial-intelligence-11773746538245.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "opinion",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/mint-lounge/business-of-life/ai-free-label-iran-war-claude-chatgpt-11773742024632.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "mint-lounge",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Don't leave pets behind: Essential tips for emergency preparedness",
+      "url": "https://www.livemint.com/mint-lounge/ideas/abandoned-pets-dubai-crisis-iran-us-israel-war-dogs-cats-emergency-11773731769999.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "mint-lounge",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "High cortisol is the new normal. Here’s how to calm your body down",
+      "url": "https://www.livemint.com/mint-lounge/wellness/high-cortisol-is-the-new-normal-how-to-calm-your-body-down-breathwork-11773740562888.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "mint-lounge",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Oscars 2026: Winners and Sinners",
+      "url": "https://www.livemint.com/mint-lounge/art-and-culture/oscars-awards-sinners-ryan-coogler-michael-b-jordan-paul-thomas-anderson-one-battle-after-another-jessie-buckley-film-11773656960242.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "mint-lounge",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Web Stories",
+      "url": "https://www.livemint.com/web-stories",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Easy hacks to instantly improve your sleep quality 27 Aug 2025",
+      "url": "https://www.livemint.com/web-stories/easy-hacks-to-instantly-improve-your-sleep-quality-visual-story-11756279467822.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "web-stories",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Classic movies everyone should watch at least once 25 Aug 2025",
+      "url": "https://www.livemint.com/web-stories/classic-movies-everyone-should-watch-at-least-once-visual-story-11756101055121.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "web-stories",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "5 ways to stay focused at work 25 Aug 2025",
+      "url": "https://www.livemint.com/web-stories/5-ways-to-stay-focused-at-work-visual-story-11756096837697.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "web-stories",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Books you must read once in your lifetime 25 Aug 2025",
+      "url": "https://www.livemint.com/web-stories/books-you-must-read-once-in-your-lifetime-visual-story-11756093696595.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "web-stories",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Subscribe",
+      "url": "https://www.livemint.com/newsletters",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "My Watchlist",
+      "url": "https://www.livemint.com/market/watchlist",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "My Vouchers",
+      "url": "https://www.livemint.com/my-vouchers",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Notifications",
+      "url": "https://www.livemint.com/notifications",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "My Reads",
+      "url": "https://www.livemint.com/myreads",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "For You",
+      "url": "https://www.livemint.com/recommended-for-you",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Fuel",
+      "url": "https://www.livemint.com/fuel-prices",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "MCX Gold Rate",
+      "url": "https://www.livemint.com/market/market-stats/commodity-mcx-gold-price",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "MCX Silver Price",
+      "url": "https://www.livemint.com/market/market-stats/commodity-mcx-silver-price",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "GoldM",
+      "url": "https://www.livemint.com/market/market-stats/commodity-mcx-goldm-price",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "SilverM",
+      "url": "https://www.livemint.com/market/market-stats/commodity-mcx-silverm-price",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "CrudeOil",
+      "url": "https://www.livemint.com/market/market-stats/commodity-mcx-crudeoil-price",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Cryptocurrency",
+      "url": "https://www.livemint.com/cryptocurrency",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Gold Price in Mumbai",
+      "url": "https://www.livemint.com/gold-prices/mumbai",
+      "isToday": false,
+      "dateHint": "",
+      "section": "gold-prices",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Gold Price in Chennai",
+      "url": "https://www.livemint.com/gold-prices/chennai",
+      "isToday": false,
+      "dateHint": "",
+      "section": "gold-prices",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Gold Price in Kolkata",
+      "url": "https://www.livemint.com/gold-prices/kolkata",
+      "isToday": false,
+      "dateHint": "",
+      "section": "gold-prices",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Silver Price in Mumbai",
+      "url": "https://www.livemint.com/silver-prices/mumbai",
+      "isToday": false,
+      "dateHint": "",
+      "section": "silver-prices",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Silver Price in Chennai",
+      "url": "https://www.livemint.com/silver-prices/chennai",
+      "isToday": false,
+      "dateHint": "",
+      "section": "silver-prices",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Silver Price in Hyderabad",
+      "url": "https://www.livemint.com/silver-prices/hyderabad",
+      "isToday": false,
+      "dateHint": "",
+      "section": "silver-prices",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Silver Price in Kolkata",
+      "url": "https://www.livemint.com/silver-prices/kolkata",
+      "isToday": false,
+      "dateHint": "",
+      "section": "silver-prices",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Tech News",
+      "url": "https://www.livemint.com/technology/tech-news",
+      "isToday": false,
+      "dateHint": "",
+      "section": "technology",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "App News",
+      "url": "https://www.livemint.com/technology/apps",
+      "isToday": false,
+      "dateHint": "",
+      "section": "technology",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Personal Loan",
+      "url": "https://www.livemint.com/money/loan/personal-loan",
+      "isToday": false,
+      "dateHint": "",
+      "section": "money",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "personal loan emi calculator",
+      "url": "https://www.livemint.com/loans/personal-loan-emi-calculator",
+      "isToday": false,
+      "dateHint": "",
+      "section": "loans",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Personal Loan Interest Rate",
+      "url": "https://www.livemint.com/loans/personal-loan-interest-rates",
+      "isToday": false,
+      "dateHint": "",
+      "section": "loans",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Personal Loan Eligibility",
+      "url": "https://www.livemint.com/loans/personal-loan-eligibility",
+      "isToday": false,
+      "dateHint": "",
+      "section": "loans",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Business Loan",
+      "url": "https://www.livemint.com/loans/business-loan",
+      "isToday": false,
+      "dateHint": "",
+      "section": "loans",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Instant Personal Loan",
+      "url": "https://www.livemint.com/loans/instant-personal-loan",
+      "isToday": false,
+      "dateHint": "",
+      "section": "loans",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Oracle CXO Leaders DialogueCXO Leaders Dialogue",
+      "url": "https://brandstories.livemint.com/CXO-Leaders-Dialogue/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "CXO-Leaders-Dialogue",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Oracle CXO Leaders Dialogue Hyderabad",
+      "url": "https://brandstories.livemint.com/oracle-cxo-dialogue-hyderabad/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "oracle-cxo-dialogue-hyderabad",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Oracle Seamless Cloud Migration",
+      "url": "https://brandstories.livemint.com/Seamless-Cloud-Migration-Chennai/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "Seamless-Cloud-Migration-Chennai",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Oracle Scaling Ambitions ​",
+      "url": "https://brandstories.livemint.com/scaling-ambitions-a-boardroom-dialogue/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "scaling-ambitions-a-boardroom-dialogue",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Oracle Mastering Multi cloud Strategy",
+      "url": "https://brandstories.livemint.com/mastering-multicloud-strategy/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "mastering-multicloud-strategy",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Zoho The Long Game",
+      "url": "https://brandstories.livemint.com/the-long-game/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "the-long-game",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Thoughtworks Digital Banking Platform Journey",
+      "url": "https://brandstories.livemint.com/digital-banking-platform-journey/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "digital-banking-platform-journey",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Lentra The State of Credit",
+      "url": "https://special-initiatives.livemint.com/the-state-of-credit/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "the-state-of-credit",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Mirae Asset MF Winning Over Volatility",
+      "url": "https://brandstories.livemint.com/winning-over-volatility/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "winning-over-volatility",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "PGIM India MF Amend, Adjust, Adapt",
+      "url": "https://brandstories.livemint.com/amend-adjust-adapt/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "amend-adjust-adapt",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Goalteller Personal Financial Strategies",
+      "url": "https://brandstories.livemint.com/personal-financial-strategies/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "personal-financial-strategies",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Oracle Unlock The Value of CX",
+      "url": "https://brandstories.livemint.com/bring-your-data-build-your-future/unlock-the-value-of-CX/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "bring-your-data-build-your-future",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Microsoft Future Tech Series",
+      "url": "https://brandstories.livemint.com/microsoft-future-tech-series/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "microsoft-future-tech-series",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Zoho Navigating The Future Of Work",
+      "url": "https://brandstories.livemint.com/Navigating-the-future-of-work/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "Navigating-the-future-of-work",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Databricks Generation AI Series",
+      "url": "https://brandstories.livemint.com/databricks-generation-ai-series/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "databricks-generation-ai-series",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Microsoft Future Ready",
+      "url": "https://brandstories.livemint.com/Microsoft_Future_Ready/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "Microsoft_Future_Ready",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Salesforce Tech4good Awards",
+      "url": "https://special-initiatives.livemint.com/all-about-ai/Tech4good-awards/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "all-about-ai",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Rolling with the Boss",
+      "url": "https://special-initiatives.livemint.com/rollin-with-the-boss/",
+      "isToday": false,
+      "dateHint": "",
+      "section": "rollin-with-the-boss",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Fairfox  The Unstoppables",
+      "url": "https://special-initiatives.livemint.com/the-unstoppables",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Focus",
+      "url": "https://www.livemint.com/focus",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "e-paper",
+      "url": "https://epaper.livemint.com/?utm_source=lm_mobile_menu&utm_medium=lm_hamburger&utm_campaign=ref",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Home Loan EMI Calculator",
+      "url": "https://www.livemint.com/tools-calculators/home-loan-emi-calculator",
+      "isToday": false,
+      "dateHint": "",
+      "section": "tools-calculators",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Car Loan EMI",
+      "url": "https://www.livemint.com/tools-calculators/car-loan-calculator",
+      "isToday": false,
+      "dateHint": "",
+      "section": "tools-calculators",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "NPS Calculator",
+      "url": "https://www.livemint.com/tools-calculators/nps-calculator",
+      "isToday": false,
+      "dateHint": "",
+      "section": "tools-calculators",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Photo Gallery",
+      "url": "https://www.livemint.com/photos",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Podcasts",
+      "url": "https://www.livemint.com/podcast",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Mint Authors",
+      "url": "https://www.livemint.com/authors",
+      "isToday": false,
+      "dateHint": "",
+      "section": "unknown",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "(no title)",
+      "url": "https://www.livemint.com/s/deeplink?utm_source=Lmwebbottom&utm_campaign=Lmwebbottom&utm_medium=msite&redirectToBrowser=false&skipPreviewPageIOS=false&appPrefix=lm&targetUrl=https://www.livemint.com/mint-apps",
+      "isToday": false,
+      "dateHint": "",
+      "section": "s",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Elections Poll Dates",
+      "url": "https://www.livemint.com/elections/election-commission-to-announce-poll-dates-for-west-bengal-assam-tamil-nadu-kerala-and-puducherry-at-4-pm-today-11773547686262.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "elections",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Holi 2026 Date",
+      "url": "https://www.livemint.com/news/trends/holi-2026-on-3-or-4-march-clear-the-confusion-around-the-date-of-festival-of-colours-11771819726475.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "news",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Gold, Silver Price",
+      "url": "https://www.livemint.com/market/stock-market-news/gold-silver-price-today-live-march-1-2026-us-iran-war-impact-gold-2-lakh-prediction-silver-100-dollars-mcx-opening-11772357102180.html",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Bank Holidays in Gujarat",
+      "url": "https://www.livemint.com/bank-holidays-india/gujarat",
+      "isToday": false,
+      "dateHint": "",
+      "section": "bank-holidays-india",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Bank Holidays in Delhi",
+      "url": "https://www.livemint.com/bank-holidays-india/delhi",
+      "isToday": false,
+      "dateHint": "",
+      "section": "bank-holidays-india",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Bank Holidays in Jammu And Kashmir",
+      "url": "https://www.livemint.com/bank-holidays-india/jammu-and-kashmir",
+      "isToday": false,
+      "dateHint": "",
+      "section": "bank-holidays-india",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "Gold Rate in Bangalore",
+      "url": "https://www.livemint.com/gold-prices/bangalore",
+      "isToday": false,
+      "dateHint": "",
+      "section": "gold-prices",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "ADANI ENTERPRISES share price",
+      "url": "https://www.livemint.com/market/market-stats/stocks-adani-enterprises-share-price-nse-bse-s0003094",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "ADANI PORTS share price",
+      "url": "https://www.livemint.com/market/market-stats/stocks-adani-ports-special-economic-zone-share-price-nse-bse-s0003086",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "APOLLO HOSPITALS share price",
+      "url": "https://www.livemint.com/market/market-stats/stocks-apollo-hospitals-enterprise-share-price-nse-bse-s0003104",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "ASIAN PAINTS share price",
+      "url": "https://www.livemint.com/market/market-stats/stocks-asian-paints-share-price-nse-bse-s0003079",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "AXIS BANK share price",
+      "url": "https://www.livemint.com/market/market-stats/stocks-axis-bank-share-price-nse-bse-s0003048",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "BAJAJ AUTO share price",
+      "url": "https://www.livemint.com/market/market-stats/stocks-bajaj-auto-share-price-nse-bse-s0003120",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "BAJAJ FINANCE share price",
+      "url": "https://www.livemint.com/market/market-stats/stocks-bajaj-finance-share-price-nse-bse-s0003015",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "BAJAJ FINSERVE share price",
+      "url": "https://www.livemint.com/market/market-stats/stocks-bajaj-finserve-share-price-nse-bse-s0003036",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "BPCL share price",
+      "url": "https://www.livemint.com/market/market-stats/stocks-bharat-petroleum-corporation-share-price-nse-bse-s0003060",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    },
+    {
+      "title": "BHARTI AIRTEL share price",
+      "url": "https://www.livemint.com/market/market-stats/stocks-bharti-airtel-share-price-nse-bse-s0003039",
+      "isToday": false,
+      "dateHint": "",
+      "section": "market",
+      "premium": false,
+      "extractedAt": "2026-03-18T18:55:24.813225Z"
+    }
+  ]
+}

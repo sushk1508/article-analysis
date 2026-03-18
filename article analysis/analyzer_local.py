@@ -28,6 +28,9 @@ import re
 import sys
 import time
 import logging
+import os
+import subprocess
+import webbrowser
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
@@ -249,6 +252,7 @@ def get_sentiment(text: str, title: str) -> tuple[str, str]:
 
     # TextBlob polarity as tiebreaker
     blob = TextBlob(text[:1500])
+    
     polarity = blob.sentiment.polarity  # -1 to +1
 
     delta = bull_score - bear_score
@@ -537,7 +541,8 @@ body{{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgro
 # ═══════════════════════════════════════════════════════════════════════════
 
 def run_pipeline(input_file: str, session_cookie: str = "", today_only: bool = False,
-                 max_articles: int = 60, output_dir: str = "output", delay: float = 0.5):
+                 max_articles: int = 10, output_dir: str = "output", delay: float = 0.5,
+                 open_report: bool = False, browser: str = "brave", brave_path: str = ""):
 
     input_data = json.loads(Path(input_file).read_text(encoding="utf-8"))
     digest_payload = build_digest_payload(
@@ -565,6 +570,44 @@ def run_pipeline(input_file: str, session_cookie: str = "", today_only: bool = F
     log.info(f"📄 JSON : {json_out}")
     log.info(f"🌐 HTML : {html_out}")
     log.info(f"❌ Failed fetches: {digest_payload.get('failed', 0)}")
+
+    if open_report:
+        _open_html_report(html_out, browser=browser, brave_path=brave_path)
+
+
+def _open_html_report(html_path: str, browser: str = "brave", brave_path: str = ""):
+    p = Path(html_path).resolve()
+    if not p.exists():
+        return
+
+    file_url = p.as_uri()
+
+    if browser.lower() != "brave":
+        webbrowser.open(file_url)
+        return
+
+    candidates = []
+    if brave_path:
+        candidates.append(brave_path)
+    candidates.extend(
+        [
+            r"C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe",
+            r"C:\Program Files (x86)\BraveSoftware\Brave-Browser\Application\brave.exe",
+            "brave",
+        ]
+    )
+
+    for exe in candidates:
+        try:
+            if exe.lower().endswith(".exe") and not Path(exe).exists():
+                continue
+            subprocess.Popen([exe, file_url], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            return
+        except Exception:
+            continue
+
+    # Fallback to default browser
+    webbrowser.open(file_url)
 
 
 def build_digest_payload(
@@ -661,9 +704,22 @@ if __name__ == "__main__":
     parser.add_argument("--input", required=True, help="Path to livemint_links_YYYY-MM-DD.json")
     parser.add_argument("--cookie", default="", help="Livemint session cookie (for premium articles)")
     parser.add_argument("--today-only", action="store_true")
-    parser.add_argument("--max", type=int, default=60)
+    parser.add_argument("--max", type=int, default=10)
     parser.add_argument("--output-dir", default="output")
     parser.add_argument("--delay", type=float, default=0.5)
+    parser.add_argument("--open", action="store_true", help="Open generated HTML report when done")
+    parser.add_argument("--browser", default="brave", help="Browser to open report (brave|default)")
+    parser.add_argument("--brave-path", default="", help="Optional full path to brave.exe")
     args = parser.parse_args()
 
-    run_pipeline(args.input, args.cookie, args.today_only, args.max, args.output_dir, args.delay)
+    run_pipeline(
+        args.input,
+        args.cookie,
+        args.today_only,
+        args.max,
+        args.output_dir,
+        args.delay,
+        args.open,
+        args.browser,
+        args.brave_path,
+    )

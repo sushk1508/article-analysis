@@ -1,30 +1,53 @@
-## Article Analysis (Render-ready)
+## Livemint Article Analysis (Static / CLI)
 
-This repo runs your Livemint **scraper → analyzer → digest website** as a small FastAPI app.
+Two-step workflow:
 
-### Run locally
+1) **Scrape links** (creates `livemint_links_YYYY-MM-DD.json`)
+2) **Analyze links** using your existing `analyzer_local.py`
+
+### Setup (one time)
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\activate
+cd "C:\Users\DELL\pythonfiles"
 pip install -r requirements.txt
+
+python -m nltk.downloader punkt stopwords punkt_tab
 python -m spacy download en_core_web_sm
 python -m textblob.download_corpora
-python -m nltk.downloader punkt stopwords punkt_tab
-playwright install chromium
-
-$env:LIVEMINT_COOKIE="paste-your-livemint-cookie-here"  # optional
-uvicorn app:app --reload
 ```
 
-Open `http://127.0.0.1:8000/`.
+If you get a permissions error installing packages, use:
 
-### Deploy to Render
+```powershell
+pip install --user -r requirements.txt
+```
 
-- **Recommended**: connect this GitHub repo to Render, it will auto-detect `render.yaml`.
-- Set env var **`LIVEMINT_COOKIE`** in Render if you want premium article access.
+### Step 1: Scrape links
 
-### What gets saved
+```powershell
+cd "C:\Users\DELL\pythonfiles\article analysis"
+python scraper.py
+```
 
-- Digests are stored as JSON in `data/digests/` (e.g. `digest_2026-03-18.json`).
+Optional (premium / logged-in):
+
+```powershell
+python scraper.py --cookie "paste-your-livemint-cookie-here"
+```
+
+### Step 2: Analyze
+
+```powershell
+python analyzer_local.py --input "livemint_links_YYYY-MM-DD.json"
+```
+
+Open the HTML automatically in Brave:
+
+```powershell
+python analyzer_local.py --input "livemint_links_YYYY-MM-DD.json" --open
+```
+
+Outputs:
+- `output/local_digest_YYYY-MM-DD.json`
+- `output/local_digest_YYYY-MM-DD.html`
 

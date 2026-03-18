@@ -1,0 +1,11 @@
+1)cd "C:\Users\DELL\pythonfiles"
+
+pip install -r requirements.txt
+python -m nltk.downloader punkt stopwords punkt_tab
+python -m spacy download en_core_web_sm
+python -m textblob.download_corpora
+
+how to run
+cd "C:\Users\DELL\pythonfiles\article analysis"
+python scraper.py
+python analyzer_local.py --input "livemint_links_YYYY-MM-DD.json" --open

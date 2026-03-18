@@ -1,15 +1,11 @@
-fastapi
-uvicorn[standard]
-jinja2
-python-multipart
-
-playwright
+requests
+beautifulsoup4
+lxml
 
 newspaper3k
 nltk
 textblob
 spacy
-lxml
 lxml_html_clean
 Pillow
 
